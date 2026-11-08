@@ -1,0 +1,39 @@
+1|Comment peut-on se promener dans ce parc ?|B||À moto ~ À pied ~ À vélo ~ En taxi
+2|Quelle est la spécialité de Lingua Mobile ?|A||Ses leçons à distance ~ Ses professeurs expérimentés ~ Ses salles neuves connectées ~ Ses tarifs bon marché
+3|Pourquoi Pierre a-t-il écrit ce message?|A||Il annonce son absence ~ Il donne un rendez-vous ~ Il indique son arrivée ~ Il signale son retard
+4|Qu'est-ce qu'André propose à son amie ?|C||D'aller à un concert ~ D'organiser un voyage ~ De déjeuner chez lui ~ De garder ses enfants
+5|Qu'est-ce qu'on peut faire dans ce festival ?|A||Découvrir la musique locale ~ Gagner un disque dédicacé ~ Prendre un cours de chant ~ Visiter un studio d'enregistrement
+6|Qu'est-ce que Thomas raconte ?|C||Il est en vacances à Lyon ~ Il a déménagé à Marseille ~ Il débute un stage professionnel ~ Il cherche un logement à Lyon
+7|De quoi parle le directeur ?|B||De l'inscription des élèves ~ Des horaires de sortie ~ Des repas à la cantine ~ Du temps de repos
+8|Que peut-on faire dans les endroits proposés par Clémence ?|C||Cuisiner ~ Étudier ~ S'amuser ~ Se promener
+9|Qu'apprend-on sur les Français et les animaux ?|C||Ils aiment en voir dans la nature ~ Ils les regardent à la télévision ~ Ils sont nombreux à en avoir ~ Ils vont les voir dans des zoos
+10|Que propose ce concours ?|A||D'envoyer des photos ~ D'inventer une recette ~ De créer un spectacle ~ De découvrir une langue
+11|Qu'est qu'on peut acheter dans la boutique ?|C||Des chocolats ~ Des romans ~ Des valises ~ Des vêtements
+12|Pourquoi la librairie a-t-elle récolté de l'argent ?|D||Pour acheter des meubles de bibliothèque ~ Pour organiser un concours de lecture ~ Pour ouvrir un salon de thé littéraire ~ Pour s'installer dans un local plus vaste
+13|De quoi ont besoin Clément et Pierre ?|A||D'argent pour la course ~ De livres pour les enfants ~ De produits pour les repas ~ D'une voiture pour le transport
+14|Qu'est-ce que Dominique explique à Pierre ?|D||Il a un rendez-vous à l'hôpital ~ Il doit annuler leur rencontre ~ Il est parti acheter un portable ~ Il va arriver en retard chez lui
+15|Que pourra-t-on faire aux soirées du livre de jeunesse ?|C||Écouter des chansons ~ Gagner des cadeaux ~ Goûter des recettes ~ Jouer dans un film
+16|Qu'apprend-on sur le Louvre-Lens ?|B||C'est un musée peu fréquenté ~ Il a réussi à séduire un public local ~ On y découvre l'histoire de la région ~ Sa collection sera présentée à Paris
+17|De quoi parle cet article ?|B||D'un comédien qui tourne dans des bidonvilles ~ D'un homme qui produit des œuvres originales ~ De la santé d'un membre du gouvernement ~ De mesures écologiques prises par une mairie
+18|Que peut-on trouver dans ce livre ?|C||Des idées de stages en entreprise ~ Un guide des démarches d'inscription ~ Une méthode pour choisir une formation ~ Une sélection des meilleures universités
+19|Que révèle cet article sur les frites ?|B||L'origine historique de la recette ~ Le secret d'une bonne préparation ~ Les adresses où les consommer ~ Les raisons de leur popularité
+20|Qu'apprend-on dans cet article ?|B||La réputation des restaurants touristiques est menacée par Internet ~ La technologie modifie la relation à la gastronomie ~ Les grands chefs livrent leurs secrets sur des sites ~ Les traditions culinaires peuvent se perpétuer grâce au numérique
+21|Quel est l'objet de la lettre de monsieur Cellier ?|A||Le remboursement de son article ~ L'échange de son téléphone ~ L'envoie de son téléphone par la poste ~ Une réclamation sur son achat
+22|Quel est le constat de Greta Taubert après cette expérience ?|C||C'est possible à la campagne ~ C'est possible avec du temps ~ C'est possible mais pénible ~ C'est possible pour tous
+23|Quelle est la proposition de cet éditeur de manuels sur la croissance du support numérique ?|B||Il considère que l'ère du support papier est définitivement terminée ~ Il estime qu'il reste du travail à faire pour mieux préparer cette évolution ~ Il juge indispensable de n'utiliser que les supports électroniques ~ Il pense qu'il faut privilégier le contact des élèves avec l'outil internet
+24|Que projette le gouvernement australien ?|A||D'aménager des réserves restreignant la pêche ~ D'encourager une politique mondiale de la pêche ~ D'organiser des contrôles pour surveiller la pêche ~ De créer des taxes sur les produits de la pêche
+25|D'après ce texte, quel rôle les enseignants jouent-ils au sein de l'institution scolaire ?|C||Ils influencent les élèves au-delà de la classe ~ Ils installent le goût du travail en équipe ~ Ils permettent au système de se maintenir ~ Ils suscitent de nombreuses vocations
+26|Quelle information donne cette enquête sur les pratiques des enseignants?|A||Ils alternent les supports selon le type d'activité ~ Ils hésitent à utiliser les techniques informatiques ~ Ils optent toujours pour des ouvrages imprimés ~ Ils tiennent compte des progrès des apprenants
+27|Quelle critique négative ce spectateur émet-il à propos de ce film ?|B||La réalisation de l'œuvre manque de maîtrise ~ Le film tombe dans les stéréotypes du genre ~ Le jeu des comédiens lui semble plutôt médiocre ~ Le scenario du film est maladroitement construit
+28|Quelle est l'idée principale du texte ?|B||L'école est un lieu d'ennui et de contrainte ~ L'école est un lieu de formation et d'éducation ~ L'école est un lieu d'amusement et de détente ~ L'école est un lieu de conflit et de violence
+29|D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?|B||Les changements de climat ~ Les méthodes de culture ~ Les oiseaux prédateurs ~ Les politiques publiques
+30|D'après ce journaliste, quelle a été la clé du succès de Paul Bocuse ?|A||Sa connaissance des médias ~ Ses méthodes ancestrales ~ Ses recettes originales ~ Son charisme incroyable
+31|Quelle information est absente dans la lettre ?|C||Amélie a déménagé récemment ~ Amélie a invité Florence ~ Florence a beaucoup de travail ~ Florence aime le bord de mer
+32|Selon Michèle Moreau, à quoi reconnaît-on un bon livre jeunesse ?|C||Il a plus d'illustrations que d'écrit ~ Il préserve l'imaginaire des enfants ~ Il touche également les adultes ~ Il valorise le patrimoine littéraire
+33|Dans cet article, qu'apprend-on sur les festivals ?|B||D'anciens artistes ont l'occasion de monter sur scène ~ Les financements publics contribuent à leur expansion ~ Les organisateurs s'adaptent aux nouvelles tendances ~ Les tarifs proposés dépendent de la programmation
+34|Que révèle-t-on à propos de ce fleuve ?|A||Il constitue un bienfait autant qu'un problème ~ Il est menacé d'assèchement ~ Il pollue les terres avoisinantes ~ II représente un attrait touristique essentiel
+35|Quelle particularité de Jean Nouvel est louée dans cet article ?|B||Sa technique puise dans divers mouvements artistiques ~ Ses œuvres se fondent dans leur environnement ~ Son inspiration provient de ses nombreuses lectures ~ Son savoir-faire met en valeur des procédés connus
+36|Que souligne cette exposition sur Paul Cézanne ?|B||L'influence de ses contemporains ~ La singularité de ses portraits ~ Son engouement pour la nature ~ Son travail postimpressionniste
+37|Qu’est-ce qui a justifié la transformation du monde de l’éducation ?|B||Une adéquation avec l'attente des lecteurs ~ Une diffusion abusive de copies illégales ~ Une offre promotionnelle provisoire ~ Une perte croissante du nombre d'abonnés
+38|Pourquoi certains continuent-ils à porter la cravate au travail ?|D||C'est un accessoire d'élégance masculine ~ C'est un signe de reconnaissance entre pairs ~ C'est une coutume en réunion ~ C'est une marque de courtoisie
+39|Quelle est l'attitude de l'auteur vis-à-vis du téléphone portable ?|C||Il reconnait ses aspects pratiques ~ Il remet en cause des bienfaits ~ Il s'inquiète de son usage abusif ~ Il s'émerveille de sa technologie

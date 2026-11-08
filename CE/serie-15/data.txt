@@ -1,0 +1,39 @@
+1|À qui est destiné ce message de Jean ?|B||Ses amis ~ Ses collègues ~ Ses enfants ~ Ses voisins
+2|Que peut-on acheter à Evangelina ?|C||Des billets de train ~ Des légumes ~ Des pâtisseries ~ Des vêtements
+3|Quelle information a changé ?|A||L'adresse postale ~ Le courrier électronique ~ Le numéro de téléphone ~ Le site internet
+4|Quelle est l'information affichée sur ce panneau ?|D||Une adresse ~ Une date ~ Un horaire ~ Un tarif
+5|Quelle information manque au sujet de cet examen ?|A||La date ~ La matière ~ Le lieu ~ L'heure
+6|Que propose ce restaurant ?|D||D'apprendre à cuisiner des plats étrangers ~ D'organiser des repas-spectacles à thèmes ~ De gagner un voyage à la fin du repas ~ De goûter des spécialités franco-espagnoles
+7|Quand peut-on se promener dans le parc après 18h30 ?|C||En Décembre ~ En Février ~ En Mai ~ En Mars
+8|Que célèbre-t-on ?|C||Le début des vacances ~ Le déménagement de l'entreprise ~ Le départ d'un collègue ~ Les résultats de l'équipe
+9|Qu'est-ce que cette école de danse propose?|C||De participer à un concours ~ De s'inscrire à un stage ~ De tester des activités ~ De voir un spectacle
+10|Pourquoi Céline et Redha invitent-ils des amis ?|C||Pour un anniversaire ~ Pour un mariage ~ Pour un réveillon ~ Pour un spectacle
+11|À quoi sert cette application?|B||À acheter sur Internet ~ À choisir ses produits ~ À noter les magasins ~ À trouver des recettes
+12|Quel type de métier est proposé ?|C||Agent secouriste ~ Agent commercial ~ Agent de sécurité ~ Agent de circulation
+13|Que propose ce concours ?|C||De découvrir une langue ~ De faire un spectacle ~ D'envoyer des photos ~ D'inventer une recette
+14|Qu'ont ces jumelles en commun ?|C||Elles adorent utiliser Meta ~ Elles enseignent dans la même école ~ Elles habitent dans le même pays ~ Elles ont la même famille adoptive
+15|De quoi parle cet article ?|B||La difficulté de trouver un stage à l'étranger ~ La nécessité de s'exiler pour pouvoir travailler ~ Le manque de formation des jeunes diplômés ~ Le niveau trop faible de salaire proposés
+16|Quelle est la particularité de ses gants?|B||Ils évitent de rayer les appareils à écran tactile ~ Ils permettent un contact direct avec un écran tactile ~ Ils sont équipés de capteurs reliés à un écran tactile ~ Ils sont offerts lors de l'achat d'un écran tactile
+17|Quelle est la nature de la critique présentée par ce guide ?|C||Défavorable pour le restaurant ~ Nuancée pour le restaurant ~ Enthousiaste pour le restaurant ~ Objective pour le restaurant
+18|Quel événement est annoncé ?|B||Une compétition sportive ~ Une visite guidée originale ~ Une séance de gymnastique ~ Une fête familiale en plein air
+19|Que fait le journaliste dans cet extrait ?|B||Il cite un extrait d'une œuvre de Modiano ~ Il explique l'idée de départ d'un livre de Modiano ~ Il décrit le métier que Modiano exerçait à ses débuts ~ Il raconte la rencontre entre Modiano et sa femme
+20|Quel était l'objectif de Mathieu et Élodie?|B||Découvrir des recettes locales ~ Entrer en contact avec les gens ~ Réaliser une opération publicitaire ~ Vendre des spécialités françaises
+21|Quelle est la particularité du télévendeur recherché par la société Adem ?|B||Qui débutent dans le métier de la télévente ~ Qui ont de l'expérience dans la télévente ~ Qui sont intéressés par un salaire modulable ~ Qui recherche un contrat de courte durée
+22|En quoi cette salle de jeux constitue-t-elle un événement ?|A||Du fait de sa taille ~ Du fait de sa localisation ~ Du fait de sa décoration ~ Du fait de son personnel
+23|Qu'apprend-t-on sur cette technique laser ?|B||Elle est en cours de test ~ Le changement est définitif ~ Tout le monde peut en bénéficier ~ Une hospitalisation est nécessaire
+24|À quoi serait due la baisse du nombre d'insectes ?|D||L'urbanisation galopante des campagnes ~ La faible étendue des réserves écologiques ~ Le dérèglement climatique de la planète ~ Les produits utilisés dans les cultures
+25|De quelle façon peut-on contribuer à cette nouvelle émission ?|A||En envoyant des courriels sur la plateforme de l'émission ~ En étant sélectionné pour être convié sur le plateau ~ En joignant le standard de la chaîne pendant le direct ~ On participe à distance au moyen d'une cybercaméra
+26|Quel message cet homme veut-il transmettre ?|D||L'avenir de son travail est menacé par l'industrie agroalimentaire ~ La qualité des produits charcutiers est reconnue par les médecins ~ Le passage d'un métier de boucher à un autre se fait facilement ~ L'image attachée à sa profession est stéréotypée et peu valorisante
+27|D'où est tiré ce texte ?|A||Un catalogue de styliste ~ Un dictionnaire philosophique ~ Un manuel d'histoire de l'art ~ Une présentation de musée
+28|Pourquoi l'huile de palme est-elle produite massivement ?|D||C'est un produit recherché par les consommateurs ~ Elle valorise des méthodes agricoles traditionnelles ~ Ses qualités nutritionnelles sont reconnues ~ Son exploitation génère des revenus élevés
+29|Que défend le journaliste ?|B||L'accès universel à des aliments bon marché ~ L'innovation des procédés de production ~ Le développement du commerce équitable ~ Le partage d'expériences traditionnelles
+30|Quel est le sujet de la pièce ?|D||Une histoire d'amour splendide ~ Un amour entre deux retraités ~ Un homme mal aimé par sa femme ~ Un couple qui ne s'aime plus
+31|Selon ce journaliste, comment la langue française pourrait-elle évoluer ?|C||En diversifiant sa politique linguistique ~ En modernisant son enseignement ~ En s'enrichissant de tous types d'apports ~ En valorisant les particularités régionales
+32|Que pense l'auteur des réseaux sociaux ?|A||Il est indispensable de savoir s'en servir correctement ~ Il faut éviter de les utiliser dans le cadre scolaire ~ Ils représentent un danger pour les libertés individuelles ~ Ils sont incontournables en tant qu'outils d'enseignement
+33|Que pense l'auteur de l'orthographe française ?|C||Elle devrait être réformée de fond en comble ~ Elle est parsemée de prescriptions irrationnelles ~ Elle répond à certaines règles compréhensibles ~ Elle se maitrise par des exercices de mémorisation
+34|Sur quel point porte la critique négative faite à ce livre ?|D||La description du personnage ~ La longueur du texte ~ La qualité de l'écriture ~ Le déroulement des évènements
+35|Que reprochent les députés à la semaine de quatre jours ?|C||De laisser trop de temps à l'oisiveté ~ De s'écarter du modèle éducatif légal ~ De satisfaire avant tout les adultes ~ D'être à l'origine de l'échec scolaire
+36|Selon le journaliste, quel type de public pourrait s'intéresser au dernier album de F. Hardy?|B||Les acheteurs opposés au téléchargement illégal ~ Les amateurs de subtilité et de raffinement musical ~ Les admirateurs inconditionnels de l'interprète ~ Les curieux en mal de musique expérimentale
+37|Quel est l'objectif de cette université ?|C||Attirer davantage d'étudiants brillants ~ Être à la pointe de la technologie ~ Ouvrir ses cours à un public élargi ~ Proposer des disciplines inédites
+38|Quel est l'objectif de l'IEPC?|B||Embaucher des parents défavorisés ~ Faciliter l'intégration professionnelle ~ Proposer des tarifs préférentiels en crèche ~ Trouver un accueil provisoire pour les enfants
+39|Selon cette critique, quel est l'apport de ce dernier ensemble de courts-métrages?|C||Il constitue une création artistique novatrice ~ Il établit des ponts avec d'autres auteurs ~ Il fait connaître les travaux d'un écrivain ~ Il ouvre la voie à de prochaines réalisations

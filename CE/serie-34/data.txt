@@ -1,0 +1,39 @@
+1|Quel est le but de cette annonce?|A||Donner des conseils ~ Informer sur la météo ~ Présenter des activités ~ Proposer un menu
+2|Qu'est-ce que les parents doivent faire ?|A||Compléter des documents ~ Demander un programme ~ Prendre un rendez-vous ~ Visiter un établissement
+3|Qu'est-ce que cette annonce propose?|D||Des ateliers pour enfants ~ Du matériel de sport ~ Un emploi à la montagne ~ Une location de vacances
+4|Qu'est-ce que cette association propose?|D||Des achats de produits frais ~ Des conseils pour maigrir ~ Des recettes de cuisine ~ Des repas livrés à domicile
+5|Quelle est la nationalité d'Elsa ?|B||Canadienne ~ Espagnole ~ Italienne ~ Mexicaine
+6|Que demande Cannelle à son amie ?|C||D'écrire aux invités ~ D'organiser la fête ~ De garder des enfants ~ De préparer des danses
+7|Quelle information donne ce message?|B||La boutique est fermée ~ La commande est arrivée ~ La facture est disponible ~ La livraison est en retard
+8|Pourquoi Agathe écrit-elle ?|B||Pour annoncer son déménagement ~ Pour donner de ses nouvelles ~ Pour inviter Lucie en vacances ~ Pour remercier son amie
+9|Qu'est-ce que M. Giannorsi doit faire ?|A||Aller chercher un colis ~ Échanger son achat ~ Envoyer une lettre ~ Réserver son article
+10|Quel est le but du concours Europa ?|C||Dessiner des bâtiments publics originaux ~ Donner le goût du voyage aux habitants ~ Inventer une ville facile à vivre pour tous ~ Prévoir de nouveaux moyens de transport
+11|Qu'est-ce que cette annonce propose?|B||De changer les poubelles ~ De collecter du plastique ~ De gagner une bicyclette ~ De travailler pour la mairie
+12|Qu'est-ce qu'on fête ?|A||L'anniversaire d'un magasin ~ L'augmentation des ventes ~ L'ouverture d'un commerce ~ Le début des soldes d'été
+13|Quel conseil donne ce texte ?|B||De parler de ses qualités personnelles ~ De préparer un entretien d'embauche ~ D'élaborer un curriculum vitae original ~ D'insister sur sa formation universitaire
+14|Que peut-on faire avec la carte Scène+ ?|A||Assister à des spectacles ~ Obtenir de meilleures places ~ Rencontrer des comédiens ~ Suivre des visites guidées
+15|De quoi parle cet article ?|A||De l'utilisation du portable ~ De la sécurité au volant ~ Du bruit de la circulation ~ Du vote d'une nouvelle loi
+16|Que proposent ces artistes ?|B||De diffuser de la musique ~ De réutiliser des objets ~ De s'engager en politique ~ De tourner des publicités
+17|Qu'est ce qu'on apprend sur Hélène ?|B||Elle apprend le français ~ Elle est avec sa famille ~ Elle prépare un long voyage ~ Elle visite le Royaume-Uni
+18|D'après cet article, qu'apporte l'utilisation de Twitter aux élèves ?|C||Ils apprennent à se servir correctement des réseaux sociaux ~ Ils communiquent plus facilement avec l'instituteur ~ Ils comprennent mieux l'intérêt des apprentissages proposés ~ Ils sont plus attentifs après un moment de détente
+19|Quel point clé du chantier Hajer Mohammad a-t-elle souligné ?|D||Le rôle joué par les historiens ~ Le rythme de son avancement ~ Le succès auprès du public ~ Les personnes qui y travaillent
+20|Qu'apprend-on dans cet article ?|B||La réputation de restaurants touristiques est menacée par Internet ~ La technologie modifie la relation à la gastronomie ~ Les grands chefs livrent leurs secrets sur des sites ~ Les traditions culinaires peuvent se perpétuer grâce au numérique
+21|Que constate l'auteur concernant la nouvelle tendance de la restauration lyonnaise ?|A||L'adaptation de l'offre culinaire à la mode actuelle ~ La baisse de la qualité des établissements ~ La disparition graduelle de la cuisine traditionnelle ~ L'hostilité des critiques spécialisés locaux
+22|Quel est le rôle des participants à cette expérience ?|D||Effectuer un calcul ~ Évoquer un fait divers ~ Fournir un support ~ Sélectionner un souvenir
+23|Qu'apprend-on au sujet de cette galerie ?|D||Elle attire beaucoup d'investisseurs ~ Elle enregistre des ventes record ~ Elle recherche une clientèle aisée ~ Elle soutient l'esprit de création
+24|Pourquoi les candidats qui se réorientent sont-ils privilégiés dans cette faculté ?|D||Ils ont plus de facilités d'apprentissage ~ Ils ont une idée claire de leur futur métier ~ Ils sont déterminés à travailler beaucoup ~ Ils sont plus sûrs de leur nouveau choix
+25|D'après ce texte, quel rôle jouent les enseignants dans l'institution scolaire ?|C||Ils influencent les élèves au-delà de la classe ~ Ils instillent le goût du travail en équipe ~ Ils permettent au système de se maintenir ~ Ils suscitent de nombreuses vocations
+26|Qu'explique ce texte à propos de l'enseignement des mathématiques?|A||De nouvelles pédagogies semblent nécessaires ~ Il conviendrait d'améliorer les résultats des élèves ~ L'Europe doit engager une réforme des programmes ~ Un soutien scolaire journalier serait bénéfique
+27|Quelle est la particularité de la nouvelle rentrée littéraire ?|C||Des libraires menacent de fermer boutique ~ La qualité des livres publiés est catastrophique ~ Le nombre d'ouvrages à paraître a diminué ~ Un éditeur refuse de participer à cette tradition
+28|Qu'apprend-on sur les concours?|A||Ils perpétuent une forme d'exclusion ~ Le nombre de candidats s'amenuise ~ Leur niveau d'exigence diminue ~ On les réforme régulièrement
+29|Qu'est-ce qui fait le succès des montres connectées aujourd'hui ?|A||Elles contribuent à une bonne hygiène de vie ~ Elles facilitent les transactions sur Internet ~ Elles permettent de communiquer à moindre frais ~ Elles sont recommandées par le corps médical
+30|Que défend le journaliste ?|B||L'accès universel à des aliments bon marché ~ L'innovation des procédés de production ~ Le développement du commerce équitable ~ Le partage d'expériences traditionnelles
+31|D'après l'article, que privilégient les plates-formes de streaming?|C||La longévité des programmes ~ La qualité des services offerts ~ Le changement régulier des séries ~ Le contentement de leurs abonnés
+32|Selon le journaliste, quelle est l'origine du néo-nomadisme?|C||L'attirance pour les espaces naturels ~ L'insécurité des zones urbaines ~ La précarité du monde professionnel ~ Le désir de vivre en communauté
+33|Qu'apprend-on sur les nouveaux moyens de paiement en Chine?|B||Ils créent un climat de méfiance envers la technologie ~ Ils entraînent la disparition de pratiques traditionnelles ~ Ils facilitent la vie quotidienne des personnes âgées ~ Ils sont à l'origine de l'expansion économique du pays
+34|Qu'est-ce qui choque Virginie Sassoon dans les exercices donnés à sa fille en classe ?|C||Ils correspondent à des programmes scolaires obsolètes ~ Ils méconnaissent l'existence des familles recomposées ~ Ils présentent un partage sexiste des tâches dans le couple ~ Ils se moquent du quotidien des personnes sans emploi
+35|Que constate ce journaliste à propos des articles proposés par les fabricants ?|A||Ils se détériorent après un certain temps ~ Ils sont dangereux pour la santé ~ Ils sont nuisibles pour l'environnement ~ Ils sont vendus à des prix élevés
+36|Quel est le parti pris de ces journalistes ?|B||Être au plus près de l'actualité ~ Présenter des histoires positives ~ Proposer des anecdotes amusantes ~ Recenser les dérives de la société
+37|Selon l'article, que fait Dominique Barthélemy?|C||Il analyse l'établissement d'une dynastie royale ~ Il explique l'origine d'une légende médiévale ~ Il explore la construction identitaire des Français ~ Il renforce le mythe de la bataille de Bouvines
+38|Sur quoi s'appuie ce mode de consommation ?|C||Des associations de consommateurs ~ Des techniques de production nouvelles ~ Des valeurs et des intentions claires ~ Une population citadine et fortunée
+39|Comment l'auteur de l'article explique-t-il l’augmentation du nombre de parcs éoliens ?|A||Ils augmentent les ressources des municipalités ~ Ils contribuent à la protection de l'environnement ~ Ils garantissent la fourniture continue d'énergie ~ Ils participent à l'élimination des animaux nuisibles

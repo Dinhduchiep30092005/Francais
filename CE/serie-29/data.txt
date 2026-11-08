@@ -1,0 +1,39 @@
+1|Que demande Agnès à Anna ?|B||D'aller au supermarché ~ De garder son fils ~ De préparer un dessert ~ De rester dormir
+2|Combien coûte la formule avec boisson?|C||9 euros ~ 12,50 euros ~ 16 euros ~ 20 euros
+3|Qu'est-ce que le conseil de l'Europe propose à ses employés ?|A||Des cours gratuits ~ Des postes à l'étranger ~ Des stages en Italie ~ Des voyages en Europe
+4|Que va faire Pascale Rocard?|C||Avoir un bébé ~ Déménager en France ~ Jouer au cinéma ~ Organiser une exposition
+5|Que recherche la société de production ?|C||De jeunes enfants ~ Des femmes et des enfants ~ De jeunes mamans ~ Des parents avec leurs enfants
+6|Où peut-on obtenir ce ticket ?|A||À la caisse d'un cinéma ~ À l'accueil d'un opéra ~ À l'entrée d'un musée ~ Au guichet d'un théâtre
+7|Qu'est-ce qu'on propose aux parents?|B||De préparer un voyage ~ De regarder un spectacle ~ De venir à une réunion ~ De visiter une classe
+8|Pourquoi Madame Lebon écrit-elle cette annonce?|C||Pour changer un horaire ~ Pour organiser une fête ~ Pour présenter des élèves ~ Pour proposer une sortie
+9|Qu'est-ce que cette annonce propose?|A||D'apprendre à préparer des plats chez soi ~ De devenir un chef cuisinier professionnel ~ De réaliser des repas pour de grands groupes ~ De trouver de bonnes recettes sur internet
+10|Quelle information est donnée au sujet de la piscine ?|C||Elle sera fermée au mois de mars ~ Il y aura des travaux à l'intérieur ~ L'entrée se fera par une autre porte ~ Le service municipal réparera les lieux
+11|Pourquoi Ahmed écrit-il à Jacques ?|B||Pour lui communiquer la date de ses fiançailles ~ Pour lui proposer de passer le voir avec son amie ~ Pour lui annoncer son déménagement à Toulouse ~ Pour lui demander de l'accompagner en voyage
+12|Qu'est-ce qui est proposé aux agents de la mairie ?|B||D'assister à un concert à Rouen ~ De devenir membre de l'orchestre municipal ~ De suivre des cours de musique à la rentrée ~ De visiter le conservatoire
+13|Qu'est-ce qui est proposé dans cette annonce?|C||Un échange de maison ~ Un studio en centre-ville ~ Une chambre chez l'habitant ~ Une colocation entre étudiants
+14|Que pouvez-vous demander à l'accueil ?|A||L'assistance d'une personne ~ Le menu de vos déjeuners ~ Le programme de la réunion ~ Le plan des transports publics
+15|Que dénonce l’anecdote racontée dans cet article ?|B||Le grand nombre de vendeurs ambulants ~ Les dangers des aliments mal conservés ~ Les méfaits des collations après le bain ~ L'inconscience des enfants imprudents
+16|Que proposent ces artistes ?|B||De diffuser de la musique ~ De réutiliser des objets ~ De s'engager en politique ~ De tourner des publicités
+17|Qu'est-ce que cette annonce propose ?|D||De découvrir un parc d'animation ~ De gagner un séjour en famille ~ De se promener dans une ferme ~ De visiter une grande exposition
+18|Que dénonce cet article ?|D||L'ajout d'ingrédients malsains ~ Le prix des produits exotiques ~ Les annonces publicitaires ~ Les étiquettes trompeuses
+19|Qu'est-ce qu'on apprend sur cette exposition?|C||C'est un succès ~ Elle changera de lieu ~ Elle est déjà finie ~ L'entrée est gratuite
+20|Qu'est-il arrivé à Youenn ?|B||Il a avalé un mauvais morceau de fromage ~ Il a trouvé quelque chose dans son fromage ~ Il est tombé malade en mangeant du fromage ~ Il s'est fait mal aux dents avec le fromage
+21|Qui est Corinne Touzet ?|A||Actrice à la télévision française ~ Gendarme sur les routes de France ~ Championne française de conduite ~ Reporter pour la télévision française
+22|Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?|B||Elle a consommé des sucres lents ~ Elle a diversifié son alimentation ~ Elle a préféré sauter certains repas ~ Elle a privilégié les repas rapides
+23|Quel est le rôle des participants à cette expérience ?|D||Effectuer un calcul ~ Évoquer un fait divers ~ Fournir un support ~ Sélectionner un souvenir
+24|Comment cet événement est-il présenté dans l’article ?|B||Le résultat d'une lutte menée par des gens orgueilleux et intolérants ~ Le triomphe d'une opinion émise par Apollinaire, mais autrefois combattue ~ Un miracle dû à la persévérance des archéologues sur plusieurs continents ~ La consécration des œuvres européennes jusqu'alors remisées dans les musées
+25|Que devrait permettre l'intelligence artificielle dans le monde professionnel ?|B||De protéger les droits du personnel ~ De vérifier le profil des postulants ~ D'encourager la création d'emplois ~ D'éviter la discrimination à l'embauche
+26|Que pense l'auteur des nouvelles solutions écologiques?|C||Il déconseille au grand public de les adopter ~ Il estime qu'elles sont insuffisamment promues ~ Il remet en question leurs retombées positives ~ Il révèle qu'elles contribuent au déclin industriel
+27|Sur quoi repose le bon fonctionnement de l'opération lancée par l'Asef ?|B||L'efficacité d'un slogan choc ~ La coopération de ses membres ~ La distribution de brochures ~ La promotion en ligne de la campagne
+28|Que constate le journaliste à propos des études de médecine ?|B||Elles ont moins de succès que les cursus scientifiques ~ Elles représentent inégalement les milieux sociaux ~ Elles séduisent des étudiants aux profils variés ~ Elles sont source de discrimination envers les femmes
+29|Quel problème révèle cet article à propos des implants médicaux ?|D||Les données des malades sont transmises aux fabricants ~ Les incidents dus aux erreurs de diagnostic augmentent ~ Les patients se méfient des innovations technologiques ~ Les recherches sont limitées par le manque d'informations
+30|Qu'apprend-on sur le cerveau ?|B||Il est stimulé en phase d'apprentissage du langage ~ À chaque activité correspond une région précise ~ Les neurones sont concentrés dans quelques zones ~ Son développement est lié au caractère d'un individu
+31|D'après l'article, que privilégient les plates-formes de streaming?|C||La longévité des programmes ~ La qualité des services offerts ~ Le changement régulier des séries ~ Le contentement de leurs abonnés
+32|Dans cet article, qu'apprend-on sur les festivals ?|B||D'anciens artistes ont l'occasion de monter sur scène ~ Les financements publics contribuent à leur expansion ~ Les organisateurs s'adaptent aux nouvelles tendances ~ Les tarifs proposés dépendent de la programmation
+33|Qu'apprend-on sur le programme Erasmus+ ?|A||Il est méconnu du public visé ~ Il est restreint à quelques pays ~ Il favorise certains établissements ~ Il souffre d'une image négative
+34|Où exerce la personne décrite ?|D||Dans un centre de relaxation ~ Dans un laboratoire ~ Dans un musée archéologique ~ Dans un parc naturel
+35|Quelle est la réaction dont ce lecteur fait part?|C||Il aimerait que sa région soit plus combative et engagée face aux problèmes locaux ~ Il réclame de nouvelles dispositions tarifaires pour que les factures soient moins élevées ~ Il s'indigne en estimant que les reproches faits aux consommateurs sont injustifiés ~ Il trouve inquiétantes les conséquences de la mauvaise gestion des sources d'énergie
+36|Quel point de vue défend l'auteur ?|B||L'écologie est avant tout une affaire d'État ~ La concertation est la clé d'une action réussie ~ Les mesures protectionnistes sont dépassées ~ L'influence des lobbies est à prendre en compte
+37|Quel est l'objectif de cette université ?|C||Attirer davantage d'étudiants brillants ~ Être à la pointe de la technologie ~ Ouvrir ses cours à un public élargi ~ Proposer des disciplines inédites
+38|Sur quoi Michel Serres attire-t-il l'attention ?|A||L'évolution des aptitudes mentales ~ La mondialisation de la recherche scientifique ~ La transformation des savoirs fondamentaux ~ Le maintien du patrimoine culturel
+39|Qu'explique l'auteur sur les inégalités sociales ?|D||Elles diminuent dans toutes les organisations ~ Elles résultent du fonctionnement d'une société ~ Elles se combattent mieux avec de la sincérité ~ Elles se justifient par des arguments fallacieux

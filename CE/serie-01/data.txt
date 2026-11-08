@@ -1,0 +1,39 @@
+1|Que demande Agnès à Anna ?|B||D'aller au supermarché ~ De garder son fils ~ De préparer un dessert ~ De rester dormir
+2|Combien coûte la formule avec boisson ?|C||9 euros ~ 12.50 euros ~ 16 euros ~ 20 euros
+3|Qu'est-ce que le Conseil de l'Europe propose à ses employés ?|A||Des cours gratuits ~ Des postes à l'étranger ~ Des stages en Italie ~ Des voyages en Europe
+4|Que va faire Pascale Rocard?|C||Avoir un bébé ~ Déménager en France ~ Jouer au cinéma ~ Organiser une exposition
+5|Que recherche la société de production?|C||De jeunes enfants ~ Des femmes et des enfants ~ De jeunes mamans ~ Des parents avec leurs enfants
+6|Où peut-on vous donner ce ticket ?|A||À la caisse d'un cinéma ~ À l'accueil d'un opéra ~ À l'entrée d'un musée ~ Au guichet d'un théâtre
+7|Qu'est-ce qu'on propose aux parents?|B||De préparer un voyage ~ De regarder un spectacle ~ De venir à une réunion ~ De visiter une classe
+8|Pourquoi Madame Lebon écrit-elle cette annonce ?|C||Pour changer un horaire ~ Pour organiser une fête ~ Pour présenter des élèves ~ Pour proposer une sortie
+9|Qu'est-ce que cette annonce propose ?|A||D'apprendre à préparer des plats chez soi ~ De devenir un chef cuisinier professionnel ~ De réaliser des repas pour de grands groupes ~ De trouver de bonnes recettes sur internet
+10|Quelle information est donnée au sujet de la piscine?|C||Elle sera fermée au mois de mars ~ Il y aura des travaux à l'intérieur ~ L'entrée se fera par une autre porte ~ Le service municipal réparera les lieux
+11|Pourquoi Ahmed écrit-il à Jacques ?|B||Pour lui communiquer la date de ses fiançailles ~ Pour lui proposer de passer le voir avec son amie ~ Pour lui annoncer son déménagement à Toulouse ~ Pour lui demander de l'accompagner en voyage
+12|Quel était le but de l'événement « Avenir jeunesse »?|B||Accueillir les étudiants étrangers ~ Faciliter la recherche d'emploi ~ Préparer la rentrée universitaire ~ Présenter de nouvelles formations
+13|Qu’apprend-on sur les cours de natation proposés ?|B||Ils doivent être réservés à l'avance ~ Ils donnent accès au sauna ~ Ils ont lieu pendant les vacances ~ Ils sont gratuits pour les enfants
+14|Que doit faire M. Lejeune pour sa prochaine fête ?|A||Faire plus attention au bruit ~ Informer Mme Quincampoix ~ Inviter les voisins de l'étage ~ Recevoir ses invités plus tôt
+15|Que vont faire les deux femmes ce soir ?|B||Aller dans un bar ~ Assister à un spectacle ~ Dîner au restaurant ~ Voir une pièce de théâtre
+16|Qu'est-ce que ce supermarché propose à ses clients ?|C||Des promotions ~ Des vacances ~ Un jeu ~ Une fête
+17|Qu'annonce cette lettre d'information?|B||La délocalisation de l'entreprise ~ La réduction des effectifs de l'entreprise ~ La restructuration des postes de direction ~ La suspension des contrats à durée déterminée
+18|D'après ce texte, dans quelle mesure le bavardage est-il positif ?|C||Il encourage les initiatives ~ Il favorise le rendement au travail ~ Il permet d'être plus détendu ~ Il rend les gens plus cultivés
+19|Qu'est-il arrivé à Youenn ?|B||Il a avalé un mauvais morceau de fromage ~ Il a trouvé quelque chose dans son fromage ~ Il est tombé malade en mangeant du fromage ~ Il s'est fait mal aux dents avec le fromage
+20|Quel est le but de l'offre Transroch?|C||Découvrir les sites touristiques hors des sentiers battus ~ Diversifier l'offre d'abonnement aux transports en commun ~ Favoriser la mobilité urbaine grâce aux cycles non motorisés ~ Promouvoir les énergies propres respectant l'environnement
+21|Après quelle découverte le chercheur Tony Schlink est-il devenu célèbre ?|C||Il a découvert une nouvelle race de mouton ~ Il a perfectionné une machine à laver la laine ~ Il a trouvé les causes du rétrécissement de la laine ~ Il a identifié une nouvelle façon de produire de la laine
+22|Quelle conduite alimentaire a tenu cette étudiante pendant ses examens ?|B||Elle a consommé des sucres lents ~ Elle a diversifié son alimentation ~ Elle a préféré sauter certains repas ~ Elle a privilégié les repas rapides
+23|Qu'explique le texte au sujet du programme Erasmus ?|D||Il est financé par des universités publiques ~ Il est remplacé par un autre programme ~ Il facilite l'accès au monde de l'entreprise ~ Son succès auprès des étudiants se dégrade
+24|Quelle critique est faite à ce restaurant?|B||La salle a besoin d'une rénovation complète ~ Le personnel manque de chaleur et d'amabilité ~ Les artistes jouent trop fort pour le lieu ~ Les tarifs sont élevés une cuisine ordinaire
+25|Qu'apprend-on sur les services de localisation sur Internet?|B||Ce sont des réseaux de commerçants qui les ont créés ~ Ils sont financés discrètement par des entreprises ~ Les prestations qu'ils proposent sont payantes ~ Leur maintenance est assurée par des bénévoles
+26|De quoi se plaint Christine Vaillant ?|D||Du manque de salariés motivés ~ Du manque de moyens financiers ~ Du manque de chiens à former ~ Du manque de familles d'accueil
+27|Que cherche à mesurer cette enquête ?|B||La proportion de spectateurs écologistes ~ La réelle dimension écologique du festival ~ Le degré de popularité de ce festival en France ~ L'impact négatif du festival sur l'environnement
+28|Pourquoi cette publicité pour le yaourt a-t-elle été interdite ?|C||L'image proposée par la publicité nuisait au fabricant ~ Le produit vendu par la publicité était nocif pour la santé ~ Le message véhiculé par la publicité était inacceptable ~ L'usage du produit promu par la publicité était illicite
+29|À quelle conclusion aboutit cette expérience ?|A||Ce sont les violons récents qui sont les plus estimés ~ Il est difficile de maîtriser les violons anciens ~ La qualité des violons évolue avec le temps ~ Voir le violon modifier l'appréciation de l'auditeur
+30|Quel est le principal obstacle à l'accès au logement des étudiants selon cette analyse ?|A||La méfiance des propriétaires ~ La rareté des offres de logement ~ L'absence d'engagement de l'Etat ~ Le montant de la caution exigée
+31|Quelle est la position de la direction générale de la répression des fraudes ?|C||Les problèmes liés à l'hygiène sont insolubles ~ Tout le monde doit dénoncer les tricheries ~ La sagesse doit l'emporter sur la tentation ~ L'honnêteté des vendeurs est indéniable
+32|Quel est le comportement des jeunes dans le monde de l'entreprise?|C||Ils apprennent à être patients ~ Ils évoluent selon l'ancienneté ~ Ils saisissent toutes les occasions ~ Ils tâchent de conserver leur emploi
+33|Quel est l'intérêt des mentorats décrits ?|C||Créer de nouvelles sources d'emploi ~ Éviter la solitude des personnes âgées ~ Instaurer des rapports de réciprocité ~ Répondre à l'allongement de la durée de vie
+34|Qu'est ce qui fait la singularité de cette exposition ?|A||La liberté accordée aux visiteurs ~ La simplicité des moyens artistiques ~ Le classicisme de sa présentation ~ Le discours politique des plasticiens
+35|Selon l'intervenant, qu'est-ce qui caractérise le discours écologique actuel ?|B||Il apaise les tensions de la société ~ Il insiste sur le point de vue matériel ~ Il propose des programmes utopiques ~ Il traite les problèmes liés aux sols
+36|Que souligne cette exposition sur Paul Cézanne ?|B||L'influence de ses contemporains ~ La singularité de ses portraits ~ Son engouement pour la nature ~ Son travail postimpressionniste
+37|Quelles caractéristiques de ce vélo intéressent les Africains?|C||Insensible aux variations climatiques ~ Sa rigidité ~ Léger et absorbe les vibrations ~ Son prix d'achat
+38|Quelle est, selon le texte, la qualité principale de ce spectacle ?|A||L'aisance de l'acteur qui tient le rôle principal ~ La finesse de l'humour présent dans la pièce ~ Le mystère qui entoure le personnage ~ Le talent de l'ensemble des musiciens
+39|Qu'apprend-on dans ce texte au sujet des femmes ?|A||Elles ont été pionnières en informatique ~ Elles sont victimes d'inégalités salariales ~ Les sociétés craignent de les engager ~ Leurs compétences sont méconnues

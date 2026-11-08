@@ -1,0 +1,39 @@
+1|Quel moyen de transport circule après 23h ?|A||Le bus ~ Le métro ~ Le train ~ Le tramway
+2|Qu'est-ce que les parents payent pour cette activité ?|D||L'entrée ~ Le guide ~ Le repas ~ Le transport
+3|Qu'est-ce qu'on peut louer ?|A||Un appartement familial ~ Un logement étudiant ~ Une chambre en colocation ~ Une maison de campagne
+4|Qui est invité ?|D||Les artistes ~ Les élèves ~ Les enseignants ~ Les familles
+5|Qu'est-ce que cette annonce propose ?|D||D'aider à organiser une fête ~ De devenir membre d'une association ~ De distribuer des repas gratuits ~ De participer à un événement sportif
+6|Qu'est-ce que Camille explique ?|D||Elle est en voyage à Montpellier ~ Elle rencontre des amis à Paris ~ Elle suit des cours à l'université ~ Elle travaille dans un restaurant
+7|Qu'est-ce qu'on apprend sur ce cinéma ?|A||C'est un bâtiment ancien ~ Il se trouve en banlieue ~ On peut y rencontrer des acteurs ~ Ses films sont en noir et blanc
+8|Qu'apprend-on sur les Français et les animaux ?|C||Ils aiment en voir dans la nature ~ Ils les regardent à la télévision ~ Ils sont nombreux à en avoir ~ Ils vont les voir dans les zoos
+9|Qu'est-ce qu'on apprend sur ce grand magasin?|A||Beaucoup de personnes le visitent ~ Il vend des articles bon marché ~ Il y a un célèbre musée à l'intérieur ~ On y donne des cours de cuisine
+10|À quoi sert cette application?|B||À acheter sur internet ~ À choisir ses produits ~ À noter les magasins ~ À trouver des recettes
+11|Qu'est-ce que cette annonce propose ?|A||Un travail avec des enfants ~ Une colonie de vacances ~ Une compétition de sport ~ Une formation d'entraîneur
+12|Quelle stratégie commerciale est utilisée par les magasins ?|A||Baisser certains tarifs ~ Faire plus de publicité ~ Multiplier les produits ~ Ouvrir d'autres magasins
+13|Qu'est-ce que cette publicité annonce?|A||De l'aide pour une association ~ De nouveaux rayons jouets ~ Un concours de jeux vidéo ~ Une remise de 2 euros par article
+14|Qu'est-ce qu'on peut faire dans ce parc ?|B||Acheter des souvenirs bon marché ~ Découvrir des monuments connus ~ Se promener à vélo en famille ~ Suivre des visites avec un guide
+15|Quels acquis sont requis pour l’obtention d’un diplôme ?|D||Trois années d'études rémunérées ~ Une période courte sans emploi ~ Un niveau d'études universitaires minimum ~ Trois ans d'expérience professionnelle
+16|Que peut-on voir au musée Cantini de Marseille ?|B||Les objets de la vie quotidienne d'autrefois ~ Les œuvres de peintres du début du 20e siècle ~ Les pièces de mobilier du dernier propriétaire ~ Les plans de plusieurs églises marseillaises
+17|Que vont faire les enfants qui participent à ce programme ?|A||Apprendre des gestes pour protéger l'environnement ~ Dessiner des affiches contre le gaspillage alimentaire ~ Participer à un concours sur le développement durable ~ Sensibiliser leur entourage aux dangers de la pollution
+18|Quelle est la méthode de recrutement retenue par le cabinet ?|D||Auditionner plusieurs candidats en même temps ~ Faire mener l'entrevue des candidats par un futur collègue ~ Laisser les candidats s'exprimer sans les interrompe ~ Rencontrer les candidats sans rien savoir d'eux
+19|Que révèle cet article sur les frites ?|B||L'origine historique de la recette ~ Le secret d'une bonne préparation ~ Les adresses où les consommer ~ Les raisons de leur popularité
+20|Qu'offrent ces centres de vacances ?|D||Des cours de rattrapage scolaires en sciences ~ Des activités de découverte de la nature ~ Des stages de travail en laboratoire ~ Des séjours alliant détente et découvertes
+21|Qu'est-ce qui attire les gens à Nantes?|C||Sa position géographique ~ Ses traditions régionales ~ Son ambiance créative ~ Son économie stable
+22|Que constate l'expert à propos du camping?|A||Le confort a été très nettement amélioré ~ Le mode d'hébergement est écologique ~ Les prestations proposées sont inédites ~ Les prix deviennent de plus en plus attractifs
+23|Pourquoi les moustiques sont-ils plus gros que d'habitude?|C||Parce qu'il y a eu des pluies importantes ~ Parce que les femelles ont moins pondu ~ Parce que les larves ont beaucoup mangé ~ Parce qu'ils ont hiberné plus longtemps
+24|D'après l'article, à quoi les internautes sont-ils encouragés ?|C||À aider à la rénovation en travaillant au château ~ À entrer en contact avec les occupants du château ~ À financer les travaux du château par un don ~ À visiter le château, ses jardins et expositions
+25|Quel est l'intérêt de la présence de NAYA ?|B||Aider les élèves en situation de handicap ~ Améliorer les relations au sein du lycée ~ Expérimenter une méthode pédagogique ~ Renforcer la sécurité de l'établissement
+26|Selon l'article, que doivent faire les parents en matière d'éducation ?|D||Dialoguer avec leurs enfants ~ Prendre appui sur leur expérience ~ S'affranchir de leur héritage familial ~ Trouver des valeurs communes
+27|Quelle est l'attitude de l'auteur vis-à-vis de cette campagne publicitaire ?|A||Il critique son concept ~ Il dénonce son coût élevé ~ Il doute se son efficacité ~ Il prédit son échec
+28|Qu'apprend-on sur les concours ?|A||Ils perpétuent une forme d'exclusion ~ Le nombre de candidats s'amenuise ~ Leur niveau d'exigence diminue ~ On les réforme régulièrement
+29|D'après l'article, qu'est-ce qui est à l'origine de la disparition des insectes ?|B||Les changements de climat ~ Les méthodes de culture ~ Les oiseaux prédateurs ~ Les politiques publiques
+30|Quel problème évoque le journaliste ?|B||L'information est trio rarement contrôlé à sa source ~ La population est insuffisamment formée aux médias ~ Les fausses nouvelles facilement diffusées en ligne ~ Les images influencent en permanence les consommateurs
+31|Qu'apprend-on sur les Millénial dans le monde du travail ?|A||Ils bouleversent les rapports d'autorité ~ Ils évitent les postes à responsabilité ~ Ils sont moins motivés que leurs aînés ~ Ils tiennent à la stabilité de l'emploi
+32|Quel objectif cette association poursuit-elle avec ce projet ?|A||Encourager le dialogue avec le public ~ Former des acteurs en banlieue ~ Réaliser une œuvre à plusieurs mains ~ Sensibiliser à l'égalité des sexes
+33|Selon le journaliste, quelle est l'origine du néo-nomadisme?|C||L'attirance pour les espaces naturels ~ L'insécurité des zones urbaines ~ La précarité du monde professionnel ~ Le désir de vivre en communauté
+34|Qu'apprend-on sur les microagressions?|D||Ce sont des blessures corporelles superficielles ~ Elles sont commises par des groupes minoritaires ~ Les autorités universitaires s'en préoccupent peu ~ Elle peuvent nuire à certaines libertés
+35|Quand une mobilité territoriale est-elle vécue ?|D||Si c'est une occasion d'élargir son réseau social ~ Si c'est une opportunité de changer de mode de vie ~ Si c'est la possibilité de trouver un emploi ~ Si c'est le fruit d'une décision personnelle
+36|Quel est le parti pris de ces journalistes ?|B||Être au plus près de l'actualité ~ Présenter des histoires positives ~ Proposer des anecdotes amusantes ~ Recenser des dérives de la société
+37|Que pense Eliane Viennot de l'écriture inclusive ?|A||Elle favorise l'évolution des mentalités ~ Elle incarne une première historique ~ Elle permet de moderniser le lexique ~ Elle reflète les clivages de la société
+38|Que pense cet écrivain de la lecture publique d'un roman par son auteur ?|A||Elle demande de posséder des talents d'acteur ~ Elle dessert le travail d'écriture du romancier ~ Elle est particulièrement adaptée au petit écran ~ Elle rend les émissions littéraires prétentieuses
+39|Selon l'article, que recherchent les touristes ?|B||À diminuer leur empreinte écologique ~ À échapper à la banalité du quotidien ~ À participer à l'essor économique des pays visités ~ À s'enrichir au contact de nouvelles civilisations

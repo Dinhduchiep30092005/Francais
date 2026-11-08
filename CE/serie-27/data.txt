@@ -1,0 +1,39 @@
+1|De quoi parle ce message?|B||D'un déménagement ~ D'un grand voyage ~ D'une réunion de travail ~ D'une sortie culturelle
+2|Qu'est-ce que cette annonce propose ?|D||Des informations culturelles ~ Des visites en ligne gratuites ~ Un cours d'initiation à l'art ~ Un travail à temps partiel
+3|Pourquoi Sophie Leloux écrit-elle cette lettre ?|C||Elle cherche une vendeuse ~ Elle demande un renseignement ~ Elle informe une cliente ~ Elle prend un rendez-vous
+4|Que faut-il faire pour participer à ce jeu ?|A||Compléter une fiche ~ Proposer une recette ~ Répondre à une question ~ S'inscrire sur Internet
+5|Que doit faire Antoine ?|C||Apporter un document ~ Organiser un entretien ~ Rencontrer un collègue ~ Téléphoner à Ludovic
+6|Que veut faire Nathalie avec Corinne ?|A||Aller dans une boutique ~ Faire une fête ensemble ~ Vendre des vêtements ~ Voir une exposition de bijoux
+7|Qu'annonce cette affiche ?|D||Un salon des entrepreneurs ~ Une compétition sportive ~ Une conférence sur le chômage ~ Une manifestation sociale
+8|Que peuvent apporter les parents?|A||De la nourriture ~ Des cadeaux ~ Des chansons ~ Des jeux
+9|Pourquoi est-ce que Madame Dire écrit à Madame Grange ?|C||Pour lui annoncer un projet ~ Pour lui présenter un nouveau produit ~ Pour organiser leur journée de travail ~ Pour préparer son voyage
+10|Que propose le restaurant du 6 au 10 septembre ?|B||Des cours de cuisine ~ Des menus différents ~ Des plats à emporter ~ Des tickets bon marché
+11|Qu'est-ce que cet article conseille pour les chiens ?|D||De les doucher tous les jours ~ De les nourrir le matin ~ De les promener souvent ~ De les protéger de la chaleur
+12|Qu'est-ce que cette annonce propose ?|A||De participer à un jeu ~ De préparer un repas ~ De recevoir de l'argent ~ De remplir un formulaire
+13|Qu'est-ce que Dominique explique à Pierre ?|D||Il a un rendez-vous à l'hôpital ~ Il doit annuler leur rencontre ~ Il est parti acheter un portable ~ Il va arriver en retard chez lui
+14|Où les français ont-ils préféré passer leurs vacances d'été ?|D||À l'étranger ~ Dans les Alpes ~ En Europe ~ En France
+15|Selon ce texte que doit faire un urgentiste ?|A||Accueillir les patients avec bienveillance ~ Évaluer rapidement la gravité des situations ~ Expliquer clairement les problèmes ~ Savoir travailler en équipe restreinte
+16|Que permettent ces forums aux collégiens ?|B||D'avoir rapidement un emploi ~ De bien choisir une formation ~ De s'entretenir avec des élus ~ De s'inscrire dans une école
+17|Quel titre correspond le mieux à cet article ?|B||Dormir ou pas? ~ Pourquoi dormir? ~ Mieux dormir comment ? ~ Dormir, c'est quoi ?
+18|Quel serait l'objectif d'une réforme du congé parental?|B||Allonger la durée du congé parental ~ Faciliter le retour à l'emploi des mères ~ Augmenter la participation des entreprises ~ Restreindre le nombre de familles concernées
+19|Quelle est l'opinion du journaliste sur le film « Normandie nue » ?|D||Il est facile de s'identifier aux personnages ~ Les lieux de tournage sont authentiques ~ On y dresse un portrait juste de la société ~ Son humour fait passer un message sérieux
+20|Quelle est l'activité de cette association ?|C||Elle cultive des espaces verts abandonnés ~ Elle réalise de petits services d'entretien ~ Elle récolte les produits de terrains privés ~ Elle s'occupe de gérer des jardins collectifs
+21|Quel est l'objectif des conseils donnés dans cet article ?|D||Améliorer les capacités physiques ~ Découvrir de nouveaux types de sports ~ Développer le cercle de ses relations sociales ~ Maintenir les performances de la mémoire
+22|Quel est le rôle des participants à cette expérience ?|D||Effectuer un calcul ~ Évoquer un fait divers ~ Fournir un support ~ Sélectionner un souvenir
+23|Quelle est la particularité de cet écrivain ?|A||Il a écrit une œuvre abondante et variée ~ Il a toujours rêvé de devenir médecin ~ Il est emballé par les histoires d'épouvante ~ Il peine à écrire depuis quelque temps
+24|Selon cet article, quel intérêt présentent les monnaies locales?|B||Elles concurrencent le marché numérique ~ Elles contribuent à protéger l'environnement ~ Elles favorisent l'épargne des citoyens ~ Elles sécurisent les modes de paiement
+25|Quelle sera la particularité de ce projet immobilier ?|C||Il sera éloigné des magasins ~ Il sera isolé au milieu d'un parc ~ Il sera proche d'un jardin public ~ Il sera situé près d'un axe routier
+26|Comment l'auteur voit-il l'évolution du français ?|D||Elle est dépendante de décisions politiques ~ Elle est limitée par les intellectuels ~ Elle est menacée par l'essor d'autres langues ~ Elle est modelée par ses locuteurs
+27|Quel est l'objectif de la ville de Paris ?|B||Améliorer la puissance de la réception ~ Diminuer les risques sanitaires ~ Limiter les dépenses de la ville ~ Respecter les normes internationales
+28|Quel est l'objectif de Claude Bourguignon ?|A||Démontrer les dégâts des méthodes de culture intensive ~ Prouver l'efficacité des insectes contre les parasites ~ Recommander des procédés de gestion durable de l'eau ~ Vulgariser des techniques de rendement des terres
+29|Que pense ce journaliste de l'arborisation des villes ?|D||Elle a peu d'action sur le dérèglement climatique ~ Elle demande trop d'entretien aux petites villes ~ Elle doit figurer dans les programmes électoraux ~ Elle est incompatible avec les objectifs politiques
+30|À quelle conclusion aboutit cette expérience ?|A||Ce sont les violons récents qui sont les plus estimés ~ Il est difficile de maîtriser les violons anciens ~ La qualité des violons évolue avec le temps ~ Voir le violon modifie l'appréciation de l'auditeur
+31|Selon cet article, sur quoi la déforestation a-t-elle un impact?|C||Sur l'industrie des bois rares ~ Sur la démographie dans ces zones ~ Sur la pollution atmosphérique ~ Sur la progression des cultures tropicales
+32|Selon Marcel Gauchet, quel va être le rôle de l'enseignant auprès des élèves ?|A||Développer leur esprit critique ~ Encourager les débats entre eux ~ Enrichir leur capacité mémorielle ~ Évaluer régulièrement leurs acquis
+33|Qu'apprend-on sur le programme Erasmus+ ?|A||Il est méconnu du public visé ~ Il est restreint à quelques pays ~ Il favorise certains établissements ~ Il souffre d'une image négative
+34|Qu'apprend-on sur le cerveau humain?|D||Sa structure est identique chez l'homme et l'animal ~ Sa taille influe sur les compétences cognitives ~ Son développement est ralenti les premiers mois ~ Son fonctionnement est encore mystérieux
+35|Quelle est la position de l'auteur de l'article ?|D||Il conteste la fiabilité des sources d'internet ~ Il critique la surabondance de l'information ~ Il dénonce la médiocrité de la presse écrite ~ Il doute de l'intérêt des médias traditionnels
+36|Quel constat est dressé sur les jeux vidéo ?|A||La quasi-absence d'héroïnes ~ L'appel constant à la violence ~ L'atténuation des clichés ~ L'uniformité des scénarios
+37|Selon l'article, que fait Dominique Barthélemy?|C||Il analyse l'établissement d'une dynastie royale ~ Il explique l'origine d'une légende médiévale ~ Il explore la construction identitaire des Français ~ Il renforce le mythe de la bataille de Bouvines
+38|Selon l'article que va faire l'équipage du voilier La Boudeuse ?|C||Former des scientifiques à la prévention de risques écologiques ~ Innover dans les moyens de lutte contre les pollutions fluviales ~ Observer l’écosystème dans une région de grands fleuves ~ Représenter le gouvernement français lors d'une rencontre
+39|Que répondent les agriculteurs face aux critiques ?|B||Ils défendent les pratiques traditionnelles ~ Ils éprouvent le sentiment d'être incompris ~ Ils réfutent les reproches qui leur sont faits ~ Ils sont fiers de leurs apports à l'économie

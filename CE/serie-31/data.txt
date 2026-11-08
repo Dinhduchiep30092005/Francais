@@ -1,0 +1,39 @@
+1|Que propose cette association?|D||D'apprendre une nouvelle langue ~ De participer à un concours ~ De prendre des cours de cuisine ~ De rencontrer des étrangers
+2|Quelle est la spécialité de Lingua Mobile ?|A||Ses leçons à distance ~ Ses professeurs expérimentés ~ Ses salles neuves connectées ~ Ses tarifs bon marché
+3|Quel est le but de ce message?|D||Demander de téléphoner ~ Prendre des nouvelles ~ Présenter des produits ~ Rappeler un rendez-vous
+4|Pourquoi Martine envoie-t-elle ce message à Sophie ?|B||Pour annuler un dîner ~ Pour expliquer un problème ~ Pour l'inviter chez elle ~ Pour lui proposer de sortir
+5|Qui écrit ce message?|B||Les amis d'Adrien ~ La famille d'Adrien ~ Les médecins d'Adrien ~ Les voisins d'Adrien
+6|Qu'est-ce qui est organisé ?|B||Un atelier de peinture ~ Un concours de cuisine ~ Un salon des plantes ~ Une course en forêt
+7|Que propose la société Airplus ?|C||Des avions ~ Des yeux ~ Des stages ~ Des statistiques
+8|Qu'explique cette personne ?|A||Comment elle a acheté un article en ligne ~ Où elle a cherché un cadeau bon marché ~ Pourquoi elle a eu un chèque de réduction ~ Quand elle a échangé un vêtement solde
+9|À quoi sert ce service ?|B||À acheter des cadeaux ~ À envoyer des paquets ~ À louer des camions ~ À réserver des billets
+10|Qu'est-ce qui est proposé aux jeunes Européens ?|B||Des visites de musées ~ Des voyages en Europe ~ Un mois de vacances ~ Un semestre d'études
+11|Que doit faire Daniel demain ?|B||Aller déjeuner avec monsieur Dubois ~ Écrire un message à monsieur Dubois ~ Envoyer un dossier à monsieur Dubois ~ Rendre visite à monsieur Dubois
+12|Quel est le problème de ces voitures?|B||Leur couleur ~ Leur forme ~ Leur prix ~ Leur taille
+13|Quel est l'objectif de l'association Lien?|B||Centraliser les demandes de location des retraités ~ Favoriser la cohabitation entre les générations ~ Loger des jeunes en difficulté dans un studio ~ Offrir une assistance médicale aux personnes âgées
+14|Qu'est-ce qu'on apprend sur les cours de natation proposés ?|B||Ils doivent être réservés à l'avance ~ Ils donnent accès au sauna ~ Ils ont lieu pendant les vacances ~ Ils sont gratuits pour les enfants
+15|Que propose cette annonce ?|A||Accueillir le théâtre à l'école ~ Apprendre l'histoire du théâtre ~ Connaître les métiers du théâtre ~ Suivre des cours de théâtre
+16|Où est-ce que Pamela a passé ses vacances ?|D||À la montagne ~ À La Rochelle ~ Sur un bateau ~ Sur une île
+17|Qu'apprend-on sur l'achat des médicaments en ligne ?|D||C'est une pratique courante ~ Les pharmaciens s'y opposent ~ Leur paiement est sécurisé ~ On s'en méfie en France
+18|Quels sont les effets de cette expérience ?|A||Les échanges en famille s'améliorent ~ L'attention en classe est en hausse ~ Les adolescents sont plus en forme ~ La réussite aux examens augmente
+19|En quoi consiste le projet décrit dans cette annonce ?|B||Participer à un concours international d'astronomie ~ Réaliser une étude d'observation des astres ~ Se joindre à une formation d'enseignants en sciences ~ Suivre un cours de rattrapage en sciences physiques
+20|Que propose cet hôtel ?|B||Un club pour les jeunes enfants ~ Un espace de remise en forme ~ Une formule en pension complète ~ Une offre de restauration vannée
+21|Quel est l'objectif des conseils donnés dans cet article ?|D||Améliorer les capacités physiques ~ Découvrir de nouveaux types de sports ~ Développer le cercle de ses relations sociales ~ Maintenir les performances de la mémoire
+22|Quel est le rôle des participants à cette expérience?|D||Effectuer un calcul ~ Évoquer un fait divers ~ Fournir un support ~ Sélectionner un souvenir
+23|Comment le public a-t-il réagi lors du concert de Mell ?|A||Il a acclamé de toutes ses forces la chanteuse ~ Il a demandé l'annulation du concert ~ Il a invité le groupe suivant à partir ~ Il l'a retenue prisonnière toute la nuit
+24|Pourquoi la crèche était-elle en travaux ?|D||Pour accueillir des enfants plus âgés ~ Pour améliorer la sécurité du bâtiment ~ Pour multiplier les activités artistiques ~ Pour proposer davantage de places
+25|Quel est l'objectif du Comité de la Charte ?|D||Rationaliser la gestion des associations ~ Élargir le recrutement à de nouveaux bénévoles ~ Former les responsables des associations ~ Mieux communiquer sur l'utilisation des fonds
+26|Selon cet article, que doivent faire les parents en matière d'éducation?|D||Dialoguer avec leurs enfants ~ Prendre appui sur leur expérience ~ S'affranchir de leur héritage familial ~ Trouver des valeurs communes
+27|Quel est l'objectif de la politique urbaine de Montreuil ?|B||Développer la mixité sociale dans les quartiers ~ Diversifier les activités en centre-ville ~ Encourager la croissance du secteur immobilier ~ Stabiliser le nombre de logements
+28|D'où provient la désillusion des jeunes en France ?|C||De la concurrence des autres générations ~ De la course à la compétitivité ~ De la situation économique tendue ~ Des critiques émanant de leurs parents
+29|Que défend le journaliste ?|B||L'accès universel à des aliments bon marché ~ L'innovation des procédés de production ~ Le développement du commerce équitable ~ Le partage d'expériences traditionnelles
+30|Quel est le sens de la célébration de la Saint-Laurent à Pointe-à-Pitre ?|B||Consiste en un grand évènement religieux ~ Permet de découvrir les saveurs antillaises ~ Se réduit à une manifestation pour touristes ~ Se déroule dans un ancien monument restauré
+31|Que constate l'auteur de l'article ?|A||C'est la photographie qui est la forme d'art la moins valorisée ~ Il y a peu d'événements culturels consacrés à la photographie ~ Les photographies sont commercialisées à bas prix ~ N'importe qui peut s'improviser photographe
+32|Selon Marcel Gauchet, quel va être le rôle de l'enseignant auprès des élèves ?|A||Développer leur esprit critique ~ Encourager les débats entre eux ~ Enrichir leur capacité mémorielle ~ Évaluer régulièrement leurs acquis
+33|Quel constat est dressé à propos de ce syndrome?|C||Il inquiète les patrons de sociétés ~ Il touche les employés les plus faibles ~ Son existence doit être officialisée ~ Son traitement est peu efficace
+34|Où se trouve la personne décrite ?|D||Dans un centre de relaxation ~ Dans un laboratoire ~ Dans un musée archéologique ~ Dans un parc naturel
+35|Pourquoi y a-t-il des risques de coupures de courant ?|B||Parce que des tests sur les réacteurs nucléaires sont en cours ~ Parce que l'approvisionnement en électricité est compromis ~ Parce que la production française couvre à peine les besoins nationaux ~ Parce que la régulation de la consommation d'énergie est inefficace
+36|Quel point de vue défend l'auteur ?|B||L'écologie est avant tout une affaire d'État ~ La concertation est la clé d'une action réussie ~ Les mesures protectionnistes sont dépassées ~ L'influence des lobbies est à prendre en compte
+37|Quelle phrase résume exactement cet extrait de roman ?|B||Je ressentais pleinement l'anxiété des bêtes ~ Je percevais parfaitement la quiétude de cet instant ~ Je découvrais inopinément un spectacle effrayant et inquiétant ~ J'éprouvais un sentiment de crainte face à ces troupeaux d'animaux sauvages
+38|Quel est le point de vue de l'équipe de rédaction du magazine ?|A||Il faut accepter l'évolution d'une langue ~ Il faut bannir les termes anglais ~ Il faut plaire à l'ensemble des lecteurs ~ Il faut utiliser des mots basiques
+39|Que veulent faire les parents ?|D||Améliorer les résultats scolaires ~ Avoir plus de temps pour eux ~ Resserrer les liens familiaux ~ Se donner bonne conscience

@@ -3,7 +3,7 @@
 Nguồn: tcfmentor.com (trang kết quả sau khi làm bài).
 Kết quả lần làm: 9/39 câu đúng.
 
-Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), câu hỏi, 4 lựa chọn và giải thích của tcfmentor (nếu có).
+Mỗi câu có một đoạn văn đã chép từ ảnh gốc, câu hỏi, 4 lựa chọn và giải thích của tcfmentor (nếu có).
 
 ## Bảng đáp án nhanh
 
@@ -27,7 +27,15 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 1 — Đáp án: D
 
-![Câu 1](images/q01.webp)
+**Maman,**
+
+**Je fais mes devoirs de mathématiques chez Louise.**<br>
+**je rentre à 21 heures.**<br>
+**Bises et à ce soir.**
+
+**Patrick**
+
+---
 
 **Que fait Patrick chez Louise ?**
 
@@ -40,7 +48,15 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 2 — Đáp án: C
 
-![Câu 2](images/q02.webp)
+<p align="center"><strong>19h55</strong><br><strong>Série documentaire</strong><br><strong>Bonjour la Bretagne !</strong></p>
+
+<p align="center"><strong>20h35</strong><br><strong>Magazine</strong><br><strong>La grande librairie.</strong><br><strong>Présentation François Busnel</strong></p>
+
+<p align="center"><strong>21h35</strong><br><strong>Documentaire</strong><br><strong>Arman, portrait d'un peintre</strong><br><strong>et d'un sculpteur</strong></p>
+
+<p align="center"><strong>à 23h55</strong><br><strong>Série documentaire</strong><br><strong>J'irai dormir chez vous << Maroc >></strong></p>
+
+---
 
 **À quelle heure peut-on voir une émission sur l'art ?**
 
@@ -53,7 +69,13 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 3 — Đáp án: B
 
-![Câu 3](images/q03.webp)
+**Je suis bien arrivé chez moi. Je t'appelle demain pour aller voir le film.**
+
+**Je t'embrasse,**
+
+**Cyprien**
+
+---
 
 **Où est Cyprien ?**
 
@@ -66,7 +88,13 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 4 — Đáp án: C
 
-![Câu 4](images/q04.webp)
+<p align="center"><strong>La mairie vous informe</strong></p>
+
+<p align="center"><strong>Pendant les travaux, il est interdit de stationner devant l'entrée du supermarché.</strong></p>
+
+<p align="center"><strong>Merci d'utiliser le parking derrière la poste.</strong></p>
+
+---
 
 **Où Pouvez-vous laisser votre voiture pendant les travaux ?**
 
@@ -79,7 +107,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 5 — Đáp án: B
 
-![Câu 5](images/q05.webp)
+**À bord du Tip Top, le plus grand bateau du bassin d'Arcachon, laissez-vous guider pour 2h30 de promenade au gré des vents et des courants marins. Départ de la jetée Thiers tous les jours en juillet et août, selon les horaires de marée.**
+
+**Renseignez-vous la veille. Prix : 25€ par personne. Croisière limitée à 28 passagers maximum.**
+
+---
 
 **Que propose ce document ?**
 
@@ -92,7 +124,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 6 — Đáp án: D
 
-![Câu 6](images/q06.webp)
+**Le centre de Branféré a ouvert ses portes au printemps dernier dans un parc de Bretagne. Des classes du primaire y sont invitées. Les élèves y apprennent, pendant quelques jours, à connaître et à respecter la nature.**
+
+---
 
 **Qu'apprenons sur le centre de Branféré ?**
 
@@ -105,7 +139,13 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 7 — Đáp án: A
 
-![Câu 7](images/q07.webp)
+**Cher monsieur Damier,**
+
+**Nous avons le plaisir de vous annoncer que vous êtes l'heureux gagnant de notre grand jeu de l'été. Vous pouvez dès maintenant venir chercher votre prix dons votre magasin préféré où nos soldes d'autonome ont déjà commencé !**
+
+**Bien cordialement**
+
+---
 
 **Que va recevoir monsieur Damier ?**
 
@@ -118,7 +158,15 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 8 — Đáp án: C
 
-![Câu 8](images/q08.webp)
+<p align="center"><strong>GRAND JEU JARDIMARCHÉ</strong></p>
+
+<p align="center"><strong>Vous pensez avoir le plus beau jardin? Envoyez une photo à :</strong></p>
+
+<p align="center">grandjeu@jardimarche.com</p>
+
+<p align="center"><strong>Trois gagnants recevront un chèque de 500 euros valable dans tous nos magasins.</strong></p>
+
+---
 
 **Que propose Jardimarché ?**
 
@@ -131,7 +179,15 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 9 — Đáp án: D
 
-![Câu 9](images/q09.webp)
+**Bonjour Ahmed,**
+
+**Ce message pour te rappeler la réunion du lundi. Nous Commanderons des paniers repas pour le midi car la séance peut durer longtemps, les dossiers à traiter sont nombreux. Peux-tu en informer les personnes des services concernés?**<br>
+**Merci d'avance.**<br>
+**À lundi,**
+
+**Pierre**
+
+---
 
 **Que demande Pierre à Ahmed ?**
 
@@ -144,7 +200,13 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 10 — Đáp án: D
 
-![Câu 10](images/q10.webp)
+**Chers parents,**
+
+**Je profite d'une étape en ville pour vous envoyer un courriel. La randonnée se passe bien, nous marchons beaucoup avec les moniteurs. C'est fatigant mais la région est magnifique. Bisous, à bientôt.**
+
+**Karim**
+
+---
 
 **Pourquoi Karim écrit-il à ses parents ?**
 
@@ -157,7 +219,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 11 — Đáp án: B
 
-![Câu 11](images/q11.webp)
+**Vous avez entre 16 et 25 ans et vous souhaitez travailler rapidement ?**
+
+**Venez rencontrer des chefs d'entreprise et connaître les formations existantes au Salon de l'entreprise, du 3 au 9 avril prochain.**
+
+---
 
 **Qu'est-ce qu'on peut faire dans ce salon ?**
 
@@ -170,7 +236,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 12 — Đáp án: D
 
-![Câu 12](images/q12.webp)
+**Un récent sondage a révélé que le tourisme intracontinental des Européens commence à s'essouffler. Désormais, on connaît bien nos voisins, on veut donc voir autre chose. Les touristes n'ont pas l'impression de changer d'air s'ils ne quittent pas l'Union. On assiste à un développement du tourisme de longue distance, par exemple vers l'Afrique du Sud.**
+
+---
 
 **Que révèlent les dernières études sur les touristes européens ?**
 
@@ -183,7 +251,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 13 — Đáp án: A
 
-![Câu 13](images/q13.webp)
+**Ne dites plus dépendance, dites autonomie**
+
+**Les mots changent, le problème demeure. Ce problème est celui d'une population qui vit de plus en plus longtemps, grâce aux Progrès de la médecine mais dont les dernières années nécessitent très souvent une assistance à domicile ou un hébergement en maison de retraite médicalisée.**
+
+---
 
 **Selon ce texte, quelle est la difficulté rencontrée par les personnes âgées ?**
 
@@ -196,7 +268,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 14 — Đáp án: D
 
-![Câu 14](images/q14.webp)
+**Les vacanciers français ont trouvé cet été le bonheur chez eux, avec une nette préférence pour les côtes ensoleillées, tandis que les étrangers européens ou non, qui n'avaient pas choisi la France l'an dernier, sont revenus. Globalement, la fréquentation touristique a légèrement progressé, selon des données statistiques recueillies. La montagne a connu une belle saison aussi avec des taux de réservation dans les résidences de tourisme en hausse de 9% en Savoie et Haute-Savoie, dans les Alpes.**
+
+---
 
 **Dans quelle destination les Français ont-ils choisi de passer leurs vacances d'été ?**
 
@@ -209,7 +283,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 15 — Đáp án: A
 
-![Câu 15](images/q15.webp)
+<p align="center"><strong>Comment apprendre une langue étrangère ?</strong></p>
+
+**Existe-t-il un âge critique au-delà duquel il est impossible d'atteindre le niveau d'un locuteur natif ? Ce sujet fait l'objet de nombreux débats. Plus on est jeune, plus on a d'appétit pour découvrir le monde. L'apprentissage d'une langue, quelle qu'elle soit, est donc plus simple. Mais il existe également une composante sociale : on interagit avec un enfant d'une manière bien particulière, ce qui est difficile à reproduire avec un adolescent ou un adulte**
+
+---
 
 **D'après cet extrait, qu'est-ce qui favorise l'apprentissage d'une langue étrangère chez les enfants ?**
 
@@ -222,7 +300,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 16 — Đáp án: D
 
-![Câu 16](images/q16.webp)
+**Une collégienne de 13 ans a remporté un prix grâce à son idée d'entreprise. Soucieuse de l'environnement, la jeune fille a imaginé un service qui encourage la récupération de bouteilles en plastique. Son concept est simple: le consommateur échange des bouteilles en plastique vides contre un objet recyclé. Par exemple, avec une bouteille en plastique, il peut commander un stylo, avec 47 bouteilles il peut avoir un t-shirt et pour 65 bouteilles il a la possibilité d'acheter une couverture.**
+
+---
 
 **Que propose la jeune fille pour les bouteilles en plastique vides?**
 
@@ -235,7 +315,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 17 — Đáp án: B
 
-![Câu 17](images/q17.webp)
+<p align="center"><strong>Job d'été, la première expérience</strong></p>
+
+**Quand une entreprise fait appel pour la première fois à un jeune, elle n'a pas d'attente vis-à-vis de ses compétences professionnelles, c'est donc sur son comportement que vont se porter ses critères d'évaluation. Même saisonnier, il faut montrer qu'on a vraiment envie de décrocher un Job. Les jeunes sans expérience ont tout intérêt à parler de leur passion et à démontrer leur motivation. Pour un employeur, c'est ce qui reste souvent le critère le plus important.**
+
+---
 
 **Selon l'article, que faut-il faire pour trouver un job d'été ?**
 
@@ -248,7 +332,15 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 18 — Đáp án: A
 
-![Câu 18](images/q18.webp)
+<p align="center"><strong>MATCH SÈTE - TOURS</strong></p>
+
+<p align="center">Mercredi 12 novembre</p>
+
+**\* Achat des billets aux points de vente habituels: 15 €.**<br>
+**\* Réduction pour les étudiants et les détenteurs de carte « Famille nombreuse ».**<br>
+**\* Vente aux guichets du stade, le soir même: 20 €.**
+
+---
 
 **À quelle condition l'acheteur obtient-il un meilleur prix ?**
 
@@ -261,7 +353,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 19 — Đáp án: D
 
-![Câu 19](images/q19.webp)
+<p align="center"><strong>LA NEO-RURALITÉ EST DEVENUE UN PHÉNOMÈNE DE SOCIÉTÉ</strong></p>
+
+**Cette dénomination date des années 70: c'est «  le retour à la terre ». Alors que la désertification des campagnes se poursuit, un mouvement de population inverse s'opère. Il concerne des personnes jeunes, sans enfant, portant les valeurs contestataires de mai 68. Issues de toutes les classes sociales, elles ne recherchent pas spécialement le confort. Elles veulent avant tout vivre une expérience, ce qui les différencie de la population locale et ne facilite leur intégration.**
+
+---
 
 **Que veulent les néo-ruraux ?**
 
@@ -274,7 +370,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 20 — Đáp án: A
 
-![Câu 20](images/q20.webp)
+**Elle a 27 ans et a trouvé sa vocation: restauratrice de meubles. Stéphanie reçoit, à ce titre, le prix du jeune artisan d'art : « La dotation va me permettre d'ouvrir mon atelier. J'ai déjà trouvé le lieu, dans un village entre Narbonne et Carcassonne. » Son compagnon y a créé une menuiserie. Stéphanie a déjà touché à tout au fil de sa formation, dont un BTS en alternance, obtenu dans son Auvergne natale. Nous lui souhaitons beaucoup de réussite !**
+
+---
 
 **Quel projet cette personne prévoit-elle de réaliser ?**
 
@@ -287,7 +385,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 21 — Đáp án: C
 
-![Câu 21](images/q21.webp)
+<p align="center"><strong>LE RIRE POUR SOULAGER LES ENFANTS À L'HÔPITAL</strong></p>
+
+**Les « docteurs rêves » apportent joie et mieux-être aux enfants hospitalisés. Pour permettre aux petits malades d'oublier un instant leurs souffrances et de retrouver le sourire, de gentils « docteurs » viennent à leur rencontre. Vêtus d'une blouse blanche et d'un stéthoscope autour du cou, comme de véritables médecins, ils visitent les jeunes patients. Appelés les « docteurs rêves », ce sont des artistes professionnels spécialement formés qui interviennent dans les hôpitaux pédiatriques, en synergie avec les équipes médicales. Grâce à eux, les enfants peuvent s'évader un moment du monde hospitalier.**
+
+---
 
 **Quelle est la fonction des « docteurs rêves » ?**
 
@@ -300,7 +402,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 22 — Đáp án: A
 
-![Câu 22](images/q22.webp)
+<p align="center"><strong>AVANT DE POUVOIR ENTRER, IL FAUT JURER PAR ÉCRIT QUE L'ON S'ENGAGE À PARTICIPER À LA LUTTE CONTRE LE RÉCHAUFFEMENT DE LA PLANÈTE.</strong></p>
+
+**Bar Surya est devenue la première boîte de nuit écologique. Située à Londres, elle ne propose que des boissons biologiques et offre une entrée gratuite aux clients pouvant prouver qu'ils sont venus à pied, à vélo, en bus ou en métro. De plus, un système d'énergie recyclable utilise les mouvements des pieds des danseurs pour fournir une partie de l'électricité nécessaire. L'objectif affiché est de sensibiliser les jeunes au développement durable. Une bonne idée marketing qui devrait inspirer d'autres initiatives du même type...**
+
+---
 
 **Qu'est-ce qui fait l'originalité de cette discothèque ?**
 
@@ -313,7 +419,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 23 — Đáp án: B
 
-![Câu 23](images/q23.webp)
+**La ville chinoise de Chongqing vient d’inaugurer des voies réservées aux « accros » du portable sur les trottoirs. Les piétons sont en effet nombreux à ne prêter aucune attention à leur entourage, au risque de provoquer des accidents. Un parcours, délimité par des lignes blanches peintes au sol, invite ceux qui ne quittent pas des yeux leur écran à l’emprunter. L’idée de ce marquage n’est pas d’encourager l’usage des portables, mais d’inciter chacun à réfléchir à la place qu’il leur accorde dans son quotidien et à faire attention aux autres.**
+
+---
 
 **Quel est l'objectif de cette initiative concernant les portables?**
 
@@ -326,7 +434,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 24 — Đáp án: A
 
-![Câu 24](images/q24.webp)
+**Fixer des limites strictes à la pêche, c'est l'action que va mener l'Australie afin de protéger la vie aquatique. « Il est temps que la planète franchisse une nouvelle étape dans la protection des océans »  a déclaré le ministre australien de l'environnement. La création d'un réseau de parcs naturels aura un impact sur le secteur de la pêche commerciale qui devrait recevoir 79,2 millions d'euros en contrepartie. La fondation australienne pour la protection de l'environnement a qualifié cette annonce d'historique » mais elle a souligné que plusieurs zones restaient menacées par l'exploitation humaine des ressources naturelles.**
+
+---
 
 **Que projette le gouvernement australien ?**
 
@@ -339,7 +449,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 25 — Đáp án: D
 
-![Câu 25](images/q25.webp)
+**L'éducation nationale française vient d'inscrire aux programmes scolaires une initiation à la programmation informatique, appelée « code ». Le but n'est pas de faire de tous les enfants des informaticiens mais il est clair que se limiter à être uniquement un utilisateur passif constituera, par la suite, un handicap professionnel. Le chantier est immense car il faut introduire cette nouvelle matière sans compter sur suffisamment de professeurs formés pour cela. En effet, la vitesse à laquelle les technologies numériques ont changé a été bien supérieure à celle de l'évolution de la formation des équipes pédagogiques.**
+
+---
 
 **Qu'apprend-on au sujet de l'enseignement du code à l'école ?**
 
@@ -352,7 +464,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 26 — Đáp án: C
 
-![Câu 26](images/q26.webp)
+<p align="center"><strong>FUTUR MANAGER, SOYEZ GENTIL !</strong></p>
+
+**Depuis les scandales liés aux traders, les grandes écoles ont été placées sur le banc des accusés : leur enseignement se limitait à un savoir technique, directement exploitable par les entreprises. Une myopie sociale et une absence d'esprit critique menaçaient les futurs managers du monde économique. Aujourd'hui, l'éthique est devenue à la mode dans toutes les grandes écoles de management. On n'y parle plus que de « social business » et de « développement durable ». Aux côtés des activités associatives traditionnelles, les actions humanitaires se sont multipliées, et de plus en plus d'étudiants s'y investissent chaque année. Désormais, un étudiant doit avoir donné du soutien scolaire en banlieue ou mis en place un projet de microcrédit en Afrique.**
+
+---
 
 **D'après ce texte, Quelle est la nouvelle orientation des grandes écoles ?**
 
@@ -365,7 +481,10 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 27 — Đáp án: B
 
-![Câu 27](images/q27.webp)
+**D'abord surpris par la naïveté du film, puis sceptique face aux clichés habituels et gentillets de ce genre de longs-métrages potaches, on se laisse progressivement porter par la réalisation décalée du cinéaste et par l'interprétation savoureuse de la distribution. S'il manque parfois de rythme et s'il a un peu vieilli, ce film n'en demeure pas moins réussi dans sa capacité à capter l'esprit bohème et bon enfant des échanges Erasmus !**<br>
+**Après, ce n'est bien sûr pas le chef-d'œuvre de l'année, mais il est tellement rare aujourd'hui de voir un film français proposer quelque chose d'assez original et drôle sans se départir d'une certaine simplicité et d'une réelle justesse qu'on ne peut que saluer le travail du réalisateur et de sa sympathique équipe.**
+
+---
 
 **Quelle critique négative ce spectateur émet-il à propos de ce film ?**
 
@@ -378,7 +497,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 28 — Đáp án: D
 
-![Câu 28](images/q28.webp)
+**L'institution scolaire devra sans cesse être défendue, ne serait-ce que parce que la  « société civile » n'aura de cesse de vouloir assujettir l'école à ses demandes particulières. Il faut sans cesse rappeler, par exemple, que les règles de l'école ne sont pas celles de la maison. Car l'enfant n'y est plus seulement un enfant : il y devient un élève. À l'école, on ne se préoccupe plus uniquement de son confort et de son besoin d'affection ; on s'adresse d'abord à l'intelligence de l'élève. Le rapport maître-élève n'est d'ailleurs pas un rapport affectif : on ne demande pas à un professeur d'être sympathique, mais d'être exigeant et juste.**
+
+---
 
 **Quelle est l'opinion de l'auteur ?**
 
@@ -391,7 +512,13 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 29 — Đáp án: A
 
-![Câu 29](images/q29.webp)
+**"Pendant des millénaires, les chercheurs du monde entier ont jalousement gardé leurs données. Essentiellement parce qu'ils pensaient que le contrôle de l'information donnait le pouvoir"**
+
+**déclare le conservateur en paléontologie au musée d'Histoire naturelle de Londres. Les mentalités ont changé depuis quelques années à partir du moment où les savants ont pris conscience des bénéfices du travail collaboratif et du partage de l'information.**
+
+**Cependant, vouloir échanger entre chercheurs et parvenir à le faire correctement sont deux choses très différentes, c'est ce que constatent les invités d'une conférence internationale sur la biodiversité qui se tient dans la capitale britannique.**
+
+---
 
 **Que souhaitent actuellement les chercheurs ?**
 
@@ -404,7 +531,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 30 — Đáp án: A
 
-![Câu 30](images/q30.webp)
+**Trouver un logement dans une ville étudiante est un parcours du combattant pour un grand nombre d'inscrits dans l'enseignement supérieur. La barrière est parfois infranchissable. Non seulement les loyers sont élevés mais la sélection des candidats par les propriétaires est très dure, souvent basée sur le niveau de revenus des garants. Pour lever ce frein, la caution locative étudiante (CLE) vient d'être généralisée à l'ensemble du territoire national après avoir été expérimentée dans quatre régions pendant un an. Avec ce dispositif, c'est l'État qui se porte garant du versement des loyers des étudiants en cas de non-paiement.**
+
+---
 
 **Quel est le principal obstacle à l'accès au logement des étudiants selon cette analyse ?**
 
@@ -417,7 +546,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 31 — Đáp án: C
 
-![Câu 31](images/q31.webp)
+**L'opération « Voile à l'école » permet chaque année à des centaines d'enfants d'apprendre à faire du bateau pendant l'école. Au départ, la voile fait peur. Pour rassurer les élèves débutants, les leçons sont très progressives. Les enseignants reçoivent des cahiers avec des explications et des informations techniques. Ils peuvent ainsi développer en classe un programme de prévention pour identifier et éviter les dangers.**
+
+---
 
 **Quel est le but de l'opération « voile à l'école » ?**
 
@@ -430,7 +561,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 32 — Đáp án: B
 
-![Câu 32](images/q32.webp)
+Christian Hincker, dessinateur reconnu, né en 1967 à Strasbourg, est devenu « Blutch » très tôt — et pas seulement parce que, dans la cour de récréation, il ressemblait trait pour trait au caporal du même nom, l'un des héros de la célèbre bande dessinée Les Tuniques Bleues. C'est aussi grâce au dessin que « le petit Christian » se protégeait : « Je me coupais du monde, ça m'arrangeait bien car je fuyais le sport ; j'avais la terreur de devenir un souffre-douleur.
+
+Le dessin m'a donné une stature au sein de la classe et m'a aidé à survivre... ». Doué, il puise dans ses lectures d'enfant de quoi développer son don : « J'étais tellement emballé par les BD que je lisais que j'essayais de prolonger le plaisir en reproduisant les ambiances de Tartine, Picsou ou Lucky Luke. »
+
+---
 
 **Comment s'explique l'engouement de Christian Hincker pour le dessin ?**
 
@@ -443,7 +578,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 33 — Đáp án: B
 
-![Câu 33](images/q33.webp)
+<p align="center"><strong>C'est un joli coup de peinture ... avant fermeture !</strong></p>
+
+**Le vieil hôpital psychiatrique du Mans, construit en 1828 et classé aux Monuments historiques depuis 2004, a vu l'arrivée de curieuses troupes. Destiné à la destruction et à la rénovation, le bâtiment a été investi par des artistes. L'occasion était idéale pour le collectif associatif « Espace provisoire » d'envahir les salles et de leur offrir une seconde vie. Plus de 1000 m² ont ainsi été occupés par une soixantaine d'artistes : musiciens, peintres, sculpteurs, photographes... tous prêts à accueillir des visiteurs et des curieux. L'objectif, non avoué, est de démontrer que la culture a sa place partout.**
+
+---
 
 **Que cherche à faire le collectif « Espace provisoire » ?**
 
@@ -456,7 +595,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 34 — Đáp án: D
 
-![Câu 34](images/q34.webp)
+<p align="center"><strong>« LE FAIT DU ROI »</strong></p>
+
+**C'est l'histoire d'un homme qui prend l'identité d'un autre, mort, en se glissant dans sa peau, dans sa vie, dans sa maison... Rien ne sert de raconter l'intrigue de ce roman, tant elle est simple et sans surprise. Cependant, l'écriture de l'auteur reste toujours aussi piquante et agréable à lire. Quant au héros principal, il est dépeint avec une certaine profondeur**
+
+---
 
 **Sur quel point porte la critique négative faite à ce livre ?**
 
@@ -469,7 +612,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 35 — Đáp án: A
 
-![Câu 35](images/q35.webp)
+**L'ambition de cet auteur:**
+
+**Changer l'art d'écrire, rien de moins. Mais cela est dit sans emphase, d'un ton dubitatif, presque fataliste : « Changer l'art d'écrire, chaque écrivain le fait à sa manière. Je voudrais le faire de façon absolue, radicale, en abolissant totalement les histoires, l'intrigue, bien qu'il y ait toujours, en fait, des sortes de micro-narrations dans mes livres. J'ai l'idée qu'il est encore trop tôt pour savoir ce que j'ai apporté ou non. Cela dit, lorsque vous écrivez, vous êtes tellement occupé à essayer de résoudre les problèmes techniques qui se posent à chaque instant que vous n'avez pas le temps d'avoir beaucoup d'idées générales. »**
+
+---
 
 **Comment cet auteur envisage-t-il de réaliser son ambition ?**
 
@@ -482,7 +629,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 36 — Đáp án: B
 
-![Câu 36](images/q36.webp)
+**Dans leur nouvelle collection, les éditions Nil invitent des auteurs à se livrer à un exercice épistolaire intime en écrivant une lettre pour dire l'indicible. Le modèle est celle que Kafka rédigea à l’intention de son père et qu’il préféra ranger dans un tiroir, tant l'accusation portée était peu amène. Avec L'autre fille, missive adressée à sa sœur aînée, morte avant sa naissance, Annie Ernaux inaugure brillamment le concept, fidèle à son écriture tranchante et analytique. Rejetant le terme d'autofiction, l'écrivaine se dit fascinée par la réalité, partant à la recherche d'une vérité sur une mort que ses parents lui ont toujours cachée. En demandant à des auteurs de se libérer d'un vieux tourment, la collection souhaite réhabiliter un genre littéraire oublié.**
+
+---
 
 **À quel résultat la participation à cette collection conduit-elle Annie Ernaux ?**
 
@@ -495,7 +644,10 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 37 — Đáp án: B
 
-![Câu 37](images/q37.webp)
+**Une scolarisation précoce favorise une meilleure adaptation à l'univers scolaire et peut donc constituer un gage de réussite scolaire ultérieure. « La scolarisation avant 3 ans, écrit Agnès Florin (professeure de psychologie), trouve des justifications dans les résultats de plusieurs recherches, au moins pour les enfants issus de milieux défavorisés et sur certains aspects de leur développement cognitif et langagier. »**<br>
+**Par ailleurs, l'entrée précoce à l'école permet d'éviter l'apparition de troubles ou de perturbations, jouant ainsi un rôle préventif. En effet, de nombreux exemples montrent que l'entrée à l'école a permis de détecter certains problèmes psychologiques ou physiologiques chez de jeunes enfants.**
+
+---
 
 **Selon l'auteur, que permet la scolarité précoce des enfants?**
 
@@ -508,7 +660,9 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 38 — Đáp án: C
 
-![Câu 38](images/q38.webp)
+**Des voyages aux loisirs, en passant par les voitures, il n'est plus question de rater la bonne affaire. C'est pourquoi les fins de séries, les promotions et les soldes n'ont jamais été aussi populaires. On achète surtout des vêtements, jusqu'à 14 articles pour un montant moyen de 186 euros, même si l'on doit dépenser moins le reste de l'année. Le gouvernement l'a bien compris : il vient d'octroyer deux semaines supplémentaires de soldes, à la convenance des commerçants, en dehors des mois de juillet et janvier, afin de redonner un peu de tonus aux ventes.**
+
+---
 
 **Quel est le thème de cet article ?**
 
@@ -521,7 +675,11 @@ Mỗi câu có một tài liệu/đoạn văn dạng ảnh (`images/qNN.webp`), 
 
 ### Câu 39 — Đáp án: C
 
-![Câu 39](images/q39.webp)
+<p align="center"><strong>Le trois-mâts d'exploration La Boudeuse va reprendre le large pour une nouvelle mission à caractère scientifique.</strong></p>
+
+**Le voilier mettra le cap en septembre prochain sur l'Amérique du Sud et ses grands fleuves. Il se consacrera « aux études scientifiques et humaines concernant la biosphère, le réchauffement climatique et le développement durable », selon la « lettre de mission » adressée à son commandant, signée par le ministre d'État aux Transports et à l'Écologie. Cette « lettre de mission » de la République assigne à l'équipage un audacieux programme de protection de l'environnement.**
+
+---
 
 **Selon l'article, que va faire l'équipage du voilier La Boudeuse ?**
 

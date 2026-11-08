@@ -1,0 +1,39 @@
+1|De quel évènement s'agit-il ?|D||D'un anniversaire ~ D'un décès ~ D'un mariage ~ D'une naissance
+2|De quoi parle la critique ?|B||D'un concert ~ D'un film ~ D'un livre ~ D'un tableau
+3|Que peut-on acheter à Evangélina?|C||Des billets de train ~ Des légumes ~ Des pâtisseries ~ Des vêtements
+4|À qui est destinée cette annonce?|A||Aux clients de l'hôtel ~ Au service de nettoyage ~ Au directeur de l'hôtel ~ Aux serveurs du bar
+5|Qui va faire les photocopies pendant que la photocopieuse est en réparation?|B||La comptable ~ La secrétaire ~ Le directeur ~ Le réparateur
+6|Qu'est-ce que cette association voudrait faire ?|B||Aider des familles en difficulté ~ Donner un vélo à des élèves ~ Ouvrir de nouveaux collèges ~ Réparer de vieilles bicyclettes
+7|Pourquoi est-ce que le concierge écrit aux locataires ?|D||Pour annoncer un changement de couleur des poubelles ~ Pour informer de l'ouverture du nouveau local poubelle ~ Pour présenter l'entreprise de tri des poubelles ~ Pour rappeler l'utilisation correcte des poubelles
+8|Que propose la bibliothèque ?|D||De découvrir une sélection de livres ~ De gagner des places pour un festival ~ De participer à une discussion sur le jazz ~ De passer un moment agréable en musique
+9|Qu'est-ce que « Nuit Sommeil » ?|D||Un savon pour le corps ~ Un shampoing aux herbes ~ Une boisson pour dormir ~ Une crème de beauté
+10|Qu'est-ce qu'on apprend sur ce grand magasin ?|A||Beaucoup de personnes le visitent ~ Il vend des articles bon marché ~ Il y a un célèbre musée à l'intérieur ~ On y donne des cours de cuisine
+11|Pourquoi est-ce que les gens vont à la « maison de la bicyclette » ?|A||Pour échanger des conseils sur le vélo ~ Pour échanger des promenades à vélo ~ Pour s'entrainer aux courses de vélo ~ Pour trouver des vélos bon marché
+12|Que propose cette agence?|D||D'apprendre à s'orienter dans la ville ~ De se former au métier de guide ~ De visiter des expositions photo ~ De voir Lyon d'une façon différente
+13|De quoi Clément et Pierre ont-ils besoin ?|A||D'argent pour la course ~ De livres pour les enfants ~ De produits pour les repas ~ D'une voiture pour le transport
+14|Quelle information ce texte donne-t-il sur la foire de Nantes ?|C||Elle accueille plus de visiteurs cette année ~ Elle reçoit moins de visiteurs que l'année dernière ~ Elle propose une découverte du Japon ~ Elle s'est terminée dimanche dernier
+15|Pourquoi les députés utilisent-ils des tablettes numériques ?|D||Pour diminuer l'empreinte carbone ~ Pour donner une image moderne de l'assemblée ~ Pour étudier plus rapidement les amendements ~ Pour faire des économies de papier
+16|Qu'est-ce que ce message annonce?|A||Un lieu de livraison ~ Un problème de colis ~ Une date d'envoi ~ Une facture à payer
+17|De quoi est-il question dans cet article?|B||D'un comédien qui tourne dans les bidonvilles ~ D'un homme qui produit des œuvres originales ~ De la santé d'un membre du gouvernement ~ De mesures écologiques prises par une mairie
+18|Qu'explique l'auteur à propos des œuvres d'art urbain ?|D||Des musées sont prêts à les accueillir ~ Le marché voit sa cote grimper ~ Leurs auteurs sont devenus célèbres ~ On veut les préserver durablement
+19|Qu'est-ce qu'on apprend sur cette exposition ?|C||C'est un succès ~ Elle changera de lieu ~ Elle est déjà finie ~ L'entrée est gratuite
+20|Qu'apprend-on dans cet article ?|B||La réputation de restaurants touristiques est menacée par internet ~ La technologie modifie la relation à la gastronomie ~ Les grands chefs livrent leurs secrets sur des sites ~ Les traditions culinaires peuvent se perpétuer grâce au numérique
+21|Pourquoi certains jeunes consacrent-ils du temps aux personnes âgées ?|A||Pour créer un lien entre générations ~ Pour compléter leurs études ~ Pour améliorer leurs revenus ~ Parce qu'ils ne veulent plus être seuls
+22|Quel est le rôle des participants à cette expérience ?|D||Effectuer un calcul ~ Évoquer un fait divers ~ Fournir un support ~ Sélectionner un souvenir
+23|Comment le public a-t-il réagi lors du concert de Mell?|A||Il a acclamé de toutes ses forces la chanteuse ~ Il a demandé l'annulation du concert ~ Il a invité le groupe suivant à partir ~ Il l'a retenue prisonnière toute la nuit
+24|Que projette le gouvernement australien ?|A||D'aménager des réserves restreignant la pêche ~ D'encourager une politique mondiale de la pêche ~ D'organiser des contrôles pour surveiller la pêche ~ De créer des taxes sur les produits de la pêche
+25|Que devrait permettre l'intelligence artificielle dans le monde professionnel?|B||De protéger les droits du personnel ~ De vérifier le profil des postulants ~ D'encourager la création d'emplois ~ D'éviter la discrimination à l'embauche
+26|Sur quoi repose le travail photographique de Malick Sidibé ?|C||Un engagement politique ~ Une contemplation abstraite ~ Une mise en valeur de l'autre ~ Une technique de retouche
+27|Qu'apprend-on sur la communication numérique ?|B||Elle appauvrit le lexique courant ~ Elle modifie le rapport au temps ~ Elle provoque la fin du courrier postal ~ Elle transforme le geste graphique
+28|Quelle est la nouvelle priorité de Kelly H. ?|D||Changer la façon de gérer des équipes ~ Compenser le manque de formateurs ~ Réussir au sein d'une société ~ Transmettre des connaissances
+29|Qu'explique ce texte sur Vincent Van Gogh ?|C||Que sa biographie aide à mieux comprendre ses tableaux ~ Que sa correspondance avec ses proches a influencé sa peinture ~ Que ses écrits permettent de mieux cerner qui il était ~ Que ses textes confortent l'image que l'on avait de lui
+30|Qu'explique cet article à propos des chaines d'informations en continu?|C||Elles captivent l'instantanéité ~ Elles exigent un sens du discernement ~ Elles modifient le rapport au temps ~ Elles nourrissent une curiosité naissante
+31|Selon cet article, sur quoi la déforestation a-t-elle un impact?|C||Sur l'industrie des bois rares ~ Sur la démographie dans ces zones ~ Sur la pollution atmosphérique ~ Sur la progression des cultures tropicales
+32|Quel est l'intérêt des mentorats décrits ?|C||Créer de nouvelles sources d'emploi ~ Éviter la solitude des personnes âgées ~ Instaurer des rapports de réciprocité ~ Répondre à l'allongement de la durée de vie
+33|Selon ce texte, quelle est l'une des raisons qui découragent les enfants de lire ?|A||La difficulté d'accéder au sens ~ La pression exercée par la famille ~ Les méthodes d'enseignement ~ Les moqueries de leurs camarades
+34|Qu'apprend-on sur le cerveau humain?|D||Sa structure est identique chez l'homme et l'animal ~ Sa taille influe sur les compétences cognitives ~ Son développement est ralenti les premiers mois ~ Son fonctionnement est encore mystérieux
+35|Quelle est la position de l'auteur de l'article ?|D||Il conteste la fiabilité des sources d'internet ~ Il critique la surabondance de l'information ~ Il dénonce la médiocrité de la presse écrite ~ Il doute de l'intérêt des médias traditionnels
+36|Quel est le parti pris de ces journalistes ?|B||Être au plus près de l'actualité ~ Présenter des histoires positives ~ Proposer des anecdotes amusant ~ Recenser des dérives de la société
+37|Que pense Eliane Viennot de l'écriture inclusive ?|A||Elle favorise l'évolution des mentalités ~ Elle incarne une première historique ~ Elle permet de moderniser le lexique ~ Elle reflète les clivages de la société
+38|D'après la critique, quel est l'atout principal du roman d'Agnès Ledig?|D||L'alternance entre le comique et le drame ~ L'atmosphère énigmatique et inquiétante ~ La présentation de particularités régionales ~ L'émancipation des héros au cours du récit
+39|Sur quoi Michel Serres attire-t-il l'attention?|A||L'évolution des aptitudes mentales ~ La mondialisation de la recherche scientifique ~ La transformation des savoirs fondamentaux ~ Le maintien du patrimoine culturel

@@ -1,0 +1,39 @@
+1|Qu'est-ce que Stéphanie cherche ?|A||Un animal ~ Un bijou ~ Un sac ~ Un téléphone
+2|Que présente l'affiche ?|D||Un cours ~ Une fête ~ Un match ~ Un spectacle
+3|Que permet le conseil de «Vie pratique» ?|C||De faire des économies ~ De pratiquer du sport ~ De rester en bonne santé ~ De trouver des produits Bio
+4|Qu'est-ce qu'Emma demande à Jean-Eudes ?|B||De choisir une salle pour la fête ~ De s'occuper de la décoration ~ De trouver un bon restaurant ~ D'organiser son anniversaire chez lui
+5|Pourquoi Arriance écrit-elle ce message?|C||Elle doit partir une journée ~ Elle propose un déjeuner ~ Elle souhaite parler à Françoise ~ Elle veut visiter une entreprise
+6|Que propose la société Airplus ?|C||Des avions ~ Des jeux ~ Des stages ~ Des statistiques
+7|Qui a écrit cette proposition?|A||Un journal ~ Un restaurant ~ Une association ~ Une école
+8|Qu'est-ce que M. Giannorsi doit faire ?|A||Aller chercher un colis ~ Échanger son chat ~ Envoyer une lettre ~ Réserver son article
+9|Qu'apprend-on sur les français et les animaux ?|C||Ils aiment en voir dans la nature ~ Ils les regardent à la télévision ~ Ils sont nombreux à en avoir ~ Ils vont les voir dans des zones
+10|Quel est le thème du documentaire ?|A||L'alimentation ~ L'éducation ~ La cuisine ~ Le commerce
+11|Que doit faire Pierre ?|B||Aller chercher Anne ~ Faire des courses ~ Préparer le repas ~ Se coucher tôt
+12|Quel était le but de l'événement « Avenir Jeunesse » ?|B||Accueillir les étudiants étrangers ~ Faciliter la recherche de l'emploi ~ Préparer la rentrée universitaire ~ Présenter de nouvelles formations
+13|Qu'est-ce qui est proposé dans cette annonce?|C||Un échange de maison ~ Un studio en centre-ville ~ Une chambre chez l'habitant ~ Une colocation entre étudiants
+14|Que peut faire la personne qui reçoit cette lettre ?|D||Changer d'abonnement ~ Choisir un appareil ~ Payer une commande ~ Vérifier sa consommation
+15|Qu'est-ce qui est annoncé ?|B||Des pannes d'autobus ~ Des travaux sur la ligne ~ Un accident de circulation ~ Une grève des transports
+16|De quoi le texte fait-il la publicité ?|A||D'un lieu d'accueil ~ D'un monument historique ~ D'une épicerie familiale ~ D'un restaurant traditionnel
+17|Qu'est-ce qui incite les parents à inscrire leurs enfants à des activités sportives?|A||La pression de la société ~ La réputation des clubs ~ Les bienfaits pour la santé ~ Les envies des adolescents
+18|Que démontre l'auteur de cet article à propos de la lecture ?|B||C'est une activité qui enrichit l'imagination ~ Elle permet d'améliorer ses performances ~ Il est difficile de s'y livrer si on est angoissé ~ Sa pratique exige des connaissances variées
+19|Quelle est l'opinion du journaliste sur le film « Normandie Nue » ?|D||Il est facile de s'identifier aux personnages ~ Les lieux de tournage sont authentiques ~ On y dresse un portrait juste de la société ~ Son humour fait passer un message sérieux
+20|Quel est l'objectif de cette série télévisée ?|C||Informer sur de nouvelles méthodes éducatives ~ Montrer la vie de tous les jours d'un jeune couple ~ Présenter les relations familiales avec humour ~ Proposer des solutions à des situations de crise
+21|Quelle activité proposera-t-on aux enfants pendant les vacances de pâques ?|B||Un spectacle de cirque ~ Une activité de maquillage ~ Une rencontre avec un clown ~ Une sortie au Zoo
+22|Que propose cette députée à propos des publicités mettant en scène des femmes ?|D||D'interdire les photos portant atteinte à leur dignité ~ De diversifier le type de femmes prises pour modèles ~ De mentionner les références précises des produits ~ De signaler sur les photos les modifications effectuées
+23|Que constate l'expert à propos du camping?|A||Le confort a été très nettement amélioré ~ Le mode d'hébergement est écologique ~ Les prestations proposées sont inédites ~ Les prix deviennent de plus en plus attractifs
+24|Selon cet article, quel type d'action faudrait-il poursuivre ?|A||De nouvelles pratiques de vente ~ Des comportements d'achat différents ~ Des habitudes alimentaires saines ~ Des modes de recyclage innovants
+25|Quel est l'objet de ce courriel ?|D||C'est un dépôt de plainte destiné aux services de police ~ C'est une lettre de menace destinée à des voisins bruyants ~ C'est une mise en demeure destinée à un propriétaire ~ C'est une réclamation destinée au gérant d'un immeuble
+26|D'après ce texte, quelle est la nouvelle orientation des grandes écoles?|C||Créer des partenaires avec le milieu associatif ~ Former des jeunes défavorisés au management ~ Intégrer des valeurs sociales et environnementales ~ Préparer des techniciens aux dangers de la finance
+27|Quel est l'objectif de cette brigade spéciale ?|B||Contrôler la qualité sanitaire des fromages ~ Empêcher le trafic des fromages de contrebande ~ Enquêter sur les vols de fromage de luxe ~ Protéger les secrets d'élaboration des fromages
+28|De quoi parle cet article ?|D||D'un moyen de communication inédit ~ D'un système de guidage par ondes ~ D'une innovation technologique ~ D'une pollution imperceptible
+29|Dans cet extrait, qu'apprend-on sur les acheteurs ?|C||Ils donnent l'impression de vénérer les produits ~ Ils ont l'air éblouis par le gigantisme des magasins ~ Ils paraissent manipulés par une force supérieure ~ Ils semblent perdus dans le labyrinthe des rayons
+30|D'après ce journaliste, quel a été le secret du succès de Paul Bocuse ?|A||Sa connaissance des médias ~ Ses méthodes ancestrales ~ Ses recettes originales ~ Son charisme incroyable
+31|Que privilégient les plateformes de streaming, selon l'article ?|C||La longévité des programmes ~ La qualité des services offerts ~ Le changement régulier des séries ~ Le contentement de leurs abonnés
+32|Selon Marcel Gauchet, que va être le rôle de l'enseignant auprès des élèves ?|A||Développer leur esprit critique ~ Encourager les débats entre eux ~ Enrichir leur capacité mémorielle ~ Évaluer régulièrement leurs acquis
+33|Selon le journaliste, quelle est l'origine du néo-nomadisme ?|C||L'attirance pour les espaces naturels ~ L'insécurité des zones urbaines ~ La précarité du monde professionnel ~ Le désir de vivre en communauté
+34|Qu'est-ce qui fait la singularité de cette exposition?|A||La liberté accordée aux visiteurs ~ La simplicité des moyens artistiques ~ Le classicisme de sa présentation ~ Le discours politique des plasticiens
+35|Dans quelles conditions une mobilité territoriale est-elle bien vécue ?|D||Si c'est une occasion d'élargir son réseau social ~ Si c'est une opportunité de changer de mode de vie ~ Si c'est la possibilité de trouver un emploi ~ Si c'est le fruit d'une décision personnelle
+36|Selon l'auteur, quel est l'intérêt d'une épreuve orale au baccalauréat ?|A||Elle favorise l'égalité des chances ~ Elle prépare à la vie professionnelle ~ Elle remplace l'évaluation continue ~ Elle simplifie le travail des enseignants
+37|Quel est l'objectif de cette université ?|C||Attirer davantage d'étudiants brillants ~ Être à la pointe de la technologie ~ Ouvrir ses cours à un public élargi ~ Proposer des disciplines inédites
+38|Sur quoi insiste l'auteur de cet article ?|A||L'importance des agencements intérieurs ~ L'insuffisance des plages de repos ~ Les bienfaits d'un éclairage électrique optimal ~ Les effets du surmenage sur la santé
+39|Selon cette critique, quel est l'apport de ce dernier ensemble de courts-métrages?|C||Il constitue une création artistique novatrice ~ Il établit des ponts avec d'autres auteurs ~ Il fait connaître les travaux d'un écrivain ~ Il ouvre la voie à de prochaines réalisations

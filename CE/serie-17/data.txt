@@ -1,0 +1,39 @@
+1|Que propose cette association ?|D||D'apprendre une nouvelle langue ~ De participer à un concours ~ De prendre des cours de cuisine ~ De rencontrer des étrangers
+2|Pourquoi est-ce que Laura attend Mathilde ?|D||Pour aller visiter un musée ~ Pour participer à un concours ~ Pour prendre un café ensemble ~ Pour voir un événement sportif
+3|Qu'est-ce que les enfants doivent apporter pour cette activité ?|C||Un pique-nique ~ Un appareil photo ~ Une permission signée ~ Deux tickets de métro
+4|Qu'est-ce que Léa propose à son ami ?|C||D'aller au cinéma ~ De participer à un projet ~ De prendre une boisson ~ De changer de patron
+5|Pourquoi Martine envoie-t-elle un message à Sophie ?|B||Pour annuler sa sortie ~ Pour expliquer un problème ~ Pour l'inviter chez elle ~ Pour lui proposer de sortir
+6|À quoi sont invités Madame et monsieur Moreau ?|A||À un repas officiel ~ À un spectacle musical ~ À une fête de fin d'année ~ À une soirée dansante
+7|Pourquoi Camille écrit-elle ce message à Adèle ?|C||Pour acheter un cadeau avec elle ~ Pour annuler sa venue à une fête ~ Pour décider d'un rendez-vous ~ Pour inviter son ami à dîner
+8|De quoi parle cette annonce?|D||De l'ouverture d'un musée parisien ~ De voyages en Océanie ~ Des derniers jours d'une exposition ~ D'une émission de télévision
+9|Quels documents doit fournir la femme ?|A||Un document professionnel ~ Un titre de transport ~ Une enveloppe timbrée ~ Une somme d'argent
+10|Qu'est-ce qui est organisé ?|C||Un atelier de cuisine ~ Un déménagement ~ Une fête entre voisins ~ Une visite d'appartement
+11|Qu'est-ce que ce restaurant propose ?|D||Des cours de cuisine ~ Des plats à emporter ~ Un repas bon marché ~ Une boisson gratuite
+12|Que propose cette agence?|D||D'apprendre à s'orienter dans la ville ~ De se former au métier de guide ~ De visiter des expositions photos ~ De voir Lyon d'une façon différente
+13|Que conseillent ces chercheurs pour se protéger du soleil ?|C||D'utiliser des crèmes solaires à base de chocolat ~ De diminuer sa consommation de chocolat ~ De manger quotidiennement du chocolat ~ De suivre un traitement de pilule au chocolat
+14|Qu'est-ce que ce festival permet de faire ?|C||Découvrir de jeunes acteurs ~ Participer à des tournages ~ Rencontrer des stars du cinéma ~ Revoir de grands classiques
+15|Que font les bibliothécaires sur ce site internet?|D||Ils annoncent des événements culturels lyonnais ~ Ils donnent des informations sur leur métier ~ Ils proposent de nouveaux livres aux lecteurs ~ Ils répondent aux questions des internautes
+16|Que décrit-on dans ce texte ?|A||Un métier ~ Un voyage ~ Une formation ~ Une galerie
+17|Qu'apprend-on sur l'achat de médicaments en ligne ?|D||C'est une pratique courante ~ Les pharmaciens s'y opposent ~ Leur paiement est sécurisé ~ On s'en méfie en France
+18|Que dénonce cet article ?|D||L'ajout d'ingrédients malsains ~ Le prix des produits exotiques ~ Les annonces publicitaires ~ Les étiquettes trompeuses
+19|Quelles initiatives en ligne le Muséum d'histoire naturelle a-t-il décidé de mettre en place ?|A||Créer un site collaboratif de données ~ Mener une enquête sur les plantes ~ Organiser des visites de l'herbier ~ Proposer des cours de botanique
+20|Quelle est l'opinion du journaliste sur le film « Normandie Nue » ?|D||Il est facile de s'identifier au personnage ~ Les lieux de tournage sont authentiques ~ On y dresse un portrait juste de la société ~ Son humour fait passer un message sérieux
+21|Quel était l'objectif de Mathieu et Elodie ?|B||Découvrir des recettes locales ~ Entrer en contact avec les gens ~ Réaliser une opération publicitaire ~ Vendre des spécialités françaises
+22|Que présente l'auteur de l'article ?|A||Des adaptations télévisées de Maupassant ~ Des programmes d'études littéraires ~ Une exposition consacrée à Maupassant ~ Un ouvrage critique récemment paru
+23|Que regrette le PDG de la société SEB ?|D||La faible qualité de la production française ~ Le manque d'innovation dans son entreprise ~ Les contraintes des contrôles financiers ~ L'expansion de la concurrence internationale
+24|Pourquoi les candidats qui se réorientent sont-ils privilégiés dans cette faculté ?|D||Ils ont plus de facilités d'apprentissage ~ Ils ont une idée claire de leur futur métier ~ Ils sont déterminés à travailler beaucoup ~ Ils sont plus sûrs de leurs nouveaux choix
+25|Quel est l'objectif de cette journée ?|B||Découvrir le travail de recherche en laboratoire ~ Faire découvrir les formations pour devenir ingénieur ~ Inaugurer l'ouverture d'un campus universitaire ~ Obtenir des conseils afin de créer une association
+26|Sur quoi repose le travail photographique de Malick Sidibé ?|C||Un engagement politique ~ Une contemplation abstraite ~ Une mise en valeur de l'autre ~ Une technique de retouche
+27|Quelles sont les personnes à l'origine de ce projet ?|C||Des conservateurs de musée ~ Des élus européens ~ De simples citoyens ~ Des militants associatifs
+28|D'où vient la désillusion des jeunes en France ?|C||De la concurrence des autres générations ~ De la course à la compétitivité ~ De la situation économique tendue ~ Des critiques émanant de leurs parents
+29|Quel problème révèle cet article à propos des implants médicaux ?|D||Les données des malades sont transmises aux fabricants ~ Les incidents dus aux erreurs de diagnostic augmentent ~ Les patients se méfient des innovations technologiques ~ Les recherches sont limitées par le manque d'informations
+30|Selon cet article, sur quoi la déforestation a-t-elle un impact?|C||Sur l'industrie des bois rares ~ Sur la démographie dans ces zones ~ Sur la pollution atmosphérique ~ Sur la progression des cultures tropicales
+31|Quel problème soulève cet article?|C||L'addiction liée à certains aliments ~ L'inévitable uniformisation du goût ~ La difficulté à décrire les saveurs ~ La multiplication des termes culinaires
+32|Quel est l'intérêt des mentorats décrits ?|C||Créer de nouvelles sources d'emploi ~ Éviter la solitude des personnes âgées ~ Instaurer des rapports de réciprocité ~ Répondre à l'allongement de la durée de vie
+33|Quel constat dresse le journaliste à propos de la réforme des rythmes scolaires ?|C||Les familles sont opposées à toute modification ~ Les impacts financiers demeurent insurmontables ~ Les intérêts en jeu sont difficilement compatibles ~ Les opinions des experts sont en total désaccord
+34|Qu'est-ce qui fait la singularité de cette exposition?|A||La liberté accordée aux visiteurs ~ La simplicité des moyens artistiques ~ Le classicisme de sa présentation ~ Le discours politique des plasticiens
+35|Selon l'auteur de ce texte, quelle ambition les enseignants devraient-ils avoir?|A||Aborder des œuvres réputées difficiles avec leurs élèves ~ Encourager leurs élèves à écrire des textes littéraires ~ Inviter régulièrement des écrivains célèbres dans leur classe ~ Monter des pièces de théâtre d'auteurs classiques
+36|Quel constat est dressé sur les jeux vidéo ?|A||La quasi-absence d'héroïnes ~ L'appel constant à la violence ~ L'atténuation des clichés ~ L'uniformité des scénarios
+37|Que pense Eliane Viennot de l'écriture inclusive ?|B||Elle incarne une première historique ~ Elle favorise l'évolution des mentalités ~ Elle permet de moderniser le lexique ~ Elle reflète les clivages de la société
+38|Qu'est-ce qui ressort du rapport Obergo concernant le télétravail ?|B||Il donne satisfaction aux employés interrogés ~ Il est délicat à mettre en œuvre ~ Il impose une restructuration des services ~ Il nuit à la performance des cadres
+39|Quel est l'objectif de l'EPC ?|B||Embaucher des parents défavorisés ~ Faciliter l'intégration professionnelle ~ Proposer des tarifs préférentiels en crèche ~ Trouver un accueil provisoire pour les enfants
