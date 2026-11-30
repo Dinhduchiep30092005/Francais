@@ -1,0 +1,383 @@
+.page {
+  max-width: var(--layout-content-max-width);
+  margin: 0 auto;
+  padding: 20px var(--layout-page-padding-x) 96px;
+}
+
+.topRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.kicker {
+  color: var(--sk-dark);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.scoreRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+  margin-top: 16px;
+}
+
+.scoreValue {
+  color: var(--color-ink);
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.scoreMax {
+  color: var(--color-muted);
+}
+
+.facts {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.factRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+.factLabel {
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.nclc {
+  color: var(--sk-dark);
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.correct {
+  color: var(--color-ink);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.scale {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  align-items: end;
+  gap: 4px;
+  margin-top: 18px;
+}
+
+.scaleCell {
+  text-align: center;
+}
+
+.scaleBar {
+  display: block;
+  height: 6px;
+  border-radius: var(--radius-pill);
+  background: #e6e9ef;
+}
+
+.scalePassed {
+  background: var(--sk-tint);
+  box-shadow: inset 0 0 0 1px var(--sk);
+}
+
+.scaleNow {
+  height: 12px;
+  background: var(--sk);
+}
+
+.scaleLabel {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.scaleLabelNow {
+  color: var(--color-ink);
+  font-weight: 800;
+}
+
+.nextLevel {
+  margin-top: 10px;
+  color: var(--color-text);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.section {
+  margin-top: 16px;
+}
+
+.levelRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-top: 12px;
+}
+
+.levelName {
+  flex: 0 0 170px;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.levelCells {
+  display: flex;
+  flex: 1 1 200px;
+  gap: 3px;
+}
+
+.levelCell {
+  flex: 1;
+  height: 14px;
+  border-radius: 3px;
+  background: #f4c7c3;
+}
+
+.levelCellOk {
+  background: var(--sk);
+}
+
+.levelPts {
+  flex: 0 0 76px;
+  color: var(--color-ink);
+  font-weight: 700;
+  text-align: right;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.filterBtns {
+  display: flex;
+  gap: 6px;
+}
+
+.filter {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.filter[aria-pressed='true'] {
+  border-color: var(--sk);
+  background: var(--sk-tint);
+  color: var(--sk-dark);
+}
+
+.tableWrap {
+  position: relative;
+  margin-top: 12px;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: var(--size-small);
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-ink);
+}
+
+.row:hover td {
+  background: #f8f9fc;
+}
+
+.pointsOk {
+  color: var(--color-success);
+  font-weight: 700;
+}
+
+.pointsNo {
+  color: var(--color-danger);
+  font-weight: 700;
+}
+
+.showBtn {
+  min-height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.showBtn:hover {
+  background: var(--color-bg);
+}
+
+.detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.detailCol {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.detailPassage {
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.detailQuestion {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.reviewOption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-serif);
+}
+
+.reviewGood {
+  border: 2px solid var(--color-success);
+  background: var(--color-success-tint);
+}
+
+.reviewBad {
+  border: 2px solid var(--color-danger);
+  background: var(--color-danger-tint);
+}
+
+.reviewTag {
+  margin-left: auto;
+  font-family: var(--font-sans);
+  font-size: var(--size-small);
+  font-weight: 700;
+}
+
+.explain {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: var(--radius-md);
+  background: var(--sk-tint);
+}
+
+.explainLabel {
+  color: var(--sk-dark);
+  font-size: var(--size-small);
+  font-weight: 800;
+}
+
+.transcript {
+  white-space: pre-line;
+  font-family: var(--font-serif);
+}
+
+.image {
+  display: block;
+  max-width: 100%;
+  max-height: 260px;
+  margin-top: 10px;
+  border-radius: var(--radius-md);
+}
+
+.writeTitle {
+  font-size: 22px;
+  font-weight: 800;
+  margin-top: 8px;
+}
+
+.writeNote {
+  margin-top: 6px;
+  color: var(--color-muted);
+}
+
+.taskHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.pending {
+  color: var(--color-warning-text);
+  font-weight: 700;
+}
+
+.meta {
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.essay {
+  margin-top: 10px;
+  font-family: var(--font-serif);
+  line-height: 1.7;
+  color: var(--color-ink);
+  white-space: pre-wrap;
+}
+
+.resultTakes {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: #1e1636;
+  color: #fff;
+}
+
+@media (max-width: 767px) {
+  .page {
+    padding: 16px 12px 120px;
+  }
+}

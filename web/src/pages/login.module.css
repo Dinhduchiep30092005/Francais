@@ -1,0 +1,133 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 72px 16px 32px;
+}
+
+.lang {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.word {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.tagline {
+  margin-top: 4px;
+  color: var(--color-muted);
+}
+
+.card {
+  width: min(400px, 100%);
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--radius-lg);
+  background: #f1f3f8;
+}
+
+.tab {
+  min-height: 40px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.tab[aria-selected='true'] {
+  background: var(--color-surface);
+  color: var(--color-ink);
+  box-shadow: 0 1px 4px rgba(20, 33, 61, 0.14);
+}
+
+.field {
+  display: block;
+  margin-top: 14px;
+  color: var(--color-ink);
+  font-size: var(--size-small);
+  font-weight: 600;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  height: var(--layout-min-touch-target);
+  margin-top: 4px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font-size: var(--size-body);
+  font-weight: 400;
+}
+
+.hint {
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.error {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--color-danger-tint);
+  color: var(--color-danger);
+}
+
+.submit {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 14px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.google {
+  display: flex;
+  justify-content: center;
+  min-height: var(--layout-min-touch-target);
+}
+
+.googleOff {
+  width: 100%;
+}

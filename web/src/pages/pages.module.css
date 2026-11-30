@@ -1,0 +1,358 @@
+.skillGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.skillCard {
+  display: block;
+  color: var(--color-text);
+}
+
+.skillHead {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.latestLabel {
+  margin-top: 14px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.latestRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 40px;
+}
+
+.latestValue {
+  color: var(--color-ink);
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.latestMax {
+  color: var(--color-muted);
+}
+
+.progressLabel {
+  margin-top: 12px;
+  margin-bottom: 4px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.twoCols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.grow {
+  flex: 2 1 480px;
+  min-width: 0;
+}
+
+.shrink {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.levelRow {
+  display: grid;
+  grid-template-columns: 32px 1fr 44px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  color: var(--color-ink);
+}
+
+.levelBar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: #eef0f4;
+}
+
+.levelFill {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+}
+
+.levelPct {
+  font-weight: 700;
+  text-align: right;
+}
+
+.cardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.seeAll {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.seeAll:hover {
+  text-decoration: underline;
+}
+
+.recent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 -10px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  transition: background var(--motion-fast);
+}
+
+.recent:hover {
+  background: #f8f9fc;
+}
+
+.recentName {
+  flex: 1;
+  min-width: 0;
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.recentDate {
+  color: var(--color-muted);
+  font-size: var(--size-small);
+  font-weight: 400;
+}
+
+.recentCell {
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.recentFacts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 16px;
+}
+
+.testGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.testName {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-ink);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-border-strong);
+}
+
+.dotDone {
+  background: var(--color-success);
+}
+
+.testMeta {
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.testScore {
+  min-height: 21px;
+  margin-top: 10px;
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.testScoreDone {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+.testBtns {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.testBtns > :not(dialog) {
+  flex: 1;
+  padding: 0 8px;
+}
+
+.skillKicker {
+  color: var(--sk-dark);
+  font-size: var(--size-small);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.skillTitle {
+  margin-top: 4px;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.sessions {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.sessionMeta {
+  color: var(--color-muted);
+  font-size: var(--size-small);
+}
+
+.combos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.combo {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.comboName {
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.comboStatus {
+  color: var(--sk-dark);
+  font-size: var(--size-small);
+  font-weight: 600;
+}
+
+.comboWaiting {
+  color: var(--color-warning-text);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 20px;
+}
+
+.filter {
+  min-height: var(--layout-min-touch-target);
+  padding: 0 16px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.filter[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-primary-tint);
+  color: var(--color-primary);
+}
+
+.tableCard {
+  position: relative;
+  margin-top: 16px;
+  padding: 8px 12px;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+.table th {
+  padding: 10px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-muted);
+  font-size: var(--size-small);
+  font-weight: 600;
+  text-align: left;
+}
+
+.table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-ink);
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.clickRow {
+  cursor: pointer;
+}
+
+.clickRow:hover td {
+  background: #f8f9fc;
+}
+
+.skillCell {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.awaiting {
+  color: var(--color-warning-text);
+  font-weight: 600;
+}
+
+.openLink {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  .skillTitle {
+    font-size: 26px;
+  }
+
+  .recent {
+    flex-wrap: wrap;
+  }
+
+  .recentName {
+    flex-basis: calc(100% - 60px);
+  }
+}
